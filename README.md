@@ -2,6 +2,8 @@
 
 Base estática de la experiencia de reconocimiento y cumpleaños para Mery.
 
+La web se conserva en GitHub y se publica mediante GitHub Pages desde la carpeta `dist`.
+
 ## Estado actual
 
 La primera publicación contiene únicamente la estructura visual y los estados vacíos. No se han añadido fotografías ni dedicatorias.
