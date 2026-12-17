@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#E58E6F" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="description" content="Archivo especial de la cuadrilla de Mery." />
+    <title>La cuadrilla — Para ti, Mery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./quadrilla.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#archivo-cuadrilla">Saltar al archivo</a>
+
+    <div class="quadrilla-shell">
+      <header class="quadrilla-header">
+        <a class="back-link" href="./index.html#amigas" aria-label="Volver a la experiencia principal">← Volver a Mery</a>
+        <p>Archivo especial</p>
+        <p>Alba · Maider · Idoia</p>
+      </header>
+
+      <main>
+        <section class="quadrilla-hero" aria-labelledby="quadrilla-title">
+          <div class="quadrilla-hero-copy reveal-on-load">
+            <p class="eyebrow">Un capítulo aparte</p>
+            <h1 id="quadrilla-title">La<br /><em>cuadrilla.</em></h1>
+            <p class="hero-lead">Fotografías, vídeos y dedicatorias recibidas para compartirlas aquí.</p>
+            <a class="hero-link" href="#archivo-cuadrilla">
+              <span>Entrar en el recuerdo</span>
+              <span aria-hidden="true">↘</span>
+            </a>
+          </div>
+
+          <figure class="quadrilla-hero-photo reveal-on-load">
+            <img src="../img/alba/alba2.jpeg" alt="Fotografía compartida del archivo de la cuadrilla" width="2048" height="1536" />
+            <figcaption>Un recuerdo compartido</figcaption>
+          </figure>
+        </section>
+
+        <section class="quadrilla-intro" aria-label="Presentación del archivo">
+          <p class="section-kicker">Alba · Maider · Idoia</p>
+          <p class="intro-statement">Un lugar para volver a los días que se quedan.</p>
+        </section>
+
+        <section class="quadrilla-archives" id="archivo-cuadrilla" aria-labelledby="archive-title">
+          <div class="archive-heading reveal">
+            <div>
+              <p class="section-kicker">Archivo de la cuadrilla</p>
+              <h2 id="archive-title">Tres nombres,<br /><em>muchos recuerdos.</em></h2>
+            </div>
+            <p>El recorrido se irá completando a medida que lleguen nuevas fotografías, vídeos y palabras.</p>
+          </div>
+          <div class="quadrilla-list" id="quadrilla-archives"></div>
+        </section>
+
+        <section class="quadrilla-closing" aria-labelledby="closing-title">
+          <p class="section-kicker">Seguimos guardando</p>
+          <h2 id="closing-title">Lo mejor de los viajes es tener con quién volver a ellos.</h2>
+          <a class="hero-link" href="./index.html#amigas">Volver al archivo principal <span aria-hidden="true">↗</span></a>
+        </section>
+      </main>
+
+      <footer class="quadrilla-footer">
+        <span>Para Mery</span>
+        <span>Archivo especial</span>
+      </footer>
+    </div>
+
+    <dialog class="memory-dialog" id="memory-dialog" aria-labelledby="memory-dialog-title">
+      <div class="dialog-bar">
+        <p id="memory-dialog-title">Recuerdo compartido</p>
+        <button class="dialog-close" type="button" aria-label="Cerrar imagen">Cerrar</button>
+      </div>
+      <img id="dialog-image" src="" alt="" />
+    </dialog>
+
+    <script src="./content.js"></script>
+    <script defer src="./quadrilla.js"></script>
+  </body>
+</html>
