@@ -23,7 +23,7 @@ body {
   background-color: var(--sand);
   background-image:
     linear-gradient(rgba(247, 233, 220, 0.58), rgba(247, 233, 220, 0.66)),
-    url('../img/quadrilla-beach.webp');
+    url('./media/quadrilla-beach.webp');
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
@@ -97,7 +97,7 @@ figure, p, h1, h2, h3 { margin-top: 0; }
   padding: clamp(4rem, 9vw, 8rem) 0;
   background:
     linear-gradient(90deg, rgba(247, 233, 220, 0.82), rgba(247, 233, 220, 0.4)),
-    url('../img/quadrilla-beach.webp') center / cover no-repeat;
+    url('./media/quadrilla-beach.webp') center / cover no-repeat;
 }
 .quadrilla-hero-copy { position: relative; z-index: 1; }
 .eyebrow, .section-kicker {

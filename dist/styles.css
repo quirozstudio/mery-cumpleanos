@@ -25,7 +25,7 @@ body {
   background-color: var(--ivory);
   background-image:
     linear-gradient(rgba(255, 249, 245, 0.48), rgba(255, 249, 245, 0.62)),
-    url('../img/nature-sunset.webp');
+    url('./media/nature-sunset.webp');
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
@@ -145,7 +145,7 @@ button { font: inherit; }
   padding: clamp(4rem, 9vw, 8rem) 0;
   background:
     linear-gradient(90deg, rgba(255, 249, 245, 0.82) 0%, rgba(255, 249, 245, 0.56) 52%, rgba(255, 249, 245, 0.24) 100%),
-    url('../img/nature-sunset.webp') center / cover no-repeat;
+    url('./media/nature-sunset.webp') center / cover no-repeat;
 }
 
 .hero-copy { position: relative; z-index: 2; }
@@ -323,13 +323,13 @@ h2 em {
   gap: 2rem;
   background:
     linear-gradient(90deg, rgba(255, 249, 245, 0.72), rgba(255, 249, 245, 0.58)),
-    url('../img/nature-sunset.webp') center 24% / cover no-repeat;
+    url('./media/nature-sunset.webp') center 24% / cover no-repeat;
 }
 
 .archive {
   background:
     linear-gradient(rgba(255, 249, 245, 0.68), rgba(255, 249, 245, 0.76)),
-    url('../img/nature-sunset.webp') center 40% / cover no-repeat;
+    url('./media/nature-sunset.webp') center 40% / cover no-repeat;
 }
 
 .manifesto-body { max-width: 53rem; }
@@ -420,7 +420,7 @@ h2 em {
 .dedications {
   background:
     linear-gradient(rgba(249, 238, 241, 0.76), rgba(255, 249, 245, 0.82)),
-    url('../img/nature-sunset.webp') center 52% / cover no-repeat;
+    url('./media/nature-sunset.webp') center 52% / cover no-repeat;
 }
 
 .people-list { border-top: 1px solid var(--line); }
@@ -511,7 +511,7 @@ h2 em {
   color: var(--ivory);
   background:
     linear-gradient(rgba(147, 84, 108, 0.34), rgba(62, 45, 54, 0.5)),
-    url('../img/nature-sunset.webp') center 58% / cover no-repeat;
+    url('./media/nature-sunset.webp') center 58% / cover no-repeat;
   background-attachment: fixed;
 }
 .friends .section-kicker { color: var(--champagne); }
@@ -658,7 +658,7 @@ h2 em {
   text-align: center;
   background:
     linear-gradient(rgba(249, 238, 241, 0.72), rgba(255, 249, 245, 0.84)),
-    url('../img/nature-sunset.webp') center 76% / cover no-repeat;
+    url('./media/nature-sunset.webp') center 76% / cover no-repeat;
   border: 1px solid var(--old-rose);
 }
 

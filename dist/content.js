@@ -3,7 +3,7 @@ window.MERY_CONTENT = {
     title: 'Para ti, Mery',
     intro: 'Un espacio para reunir fotografías, palabras y recuerdos compartidos.',
     cover: {
-      src: '../mery-qr-final.png',
+      src: './media/mery-qr-final.png',
       alt: 'Lámina de bienvenida preparada para Mery',
       label: 'La invitación'
     }
@@ -28,7 +28,7 @@ window.MERY_CONTENT = {
         closing: '',
         signature: 'Cristina'
       },
-      media: [{ type: 'image', src: '../img/CRISTINA.png', alt: 'Fotografía recibida para el archivo de Cristina', width: 1473, height: 1194 }]
+      media: [{ type: 'image', src: './media/CRISTINA.png', alt: 'Fotografía recibida para el archivo de Cristina', width: 1473, height: 1194 }]
     },
     {
       id: 'maider',
@@ -50,7 +50,7 @@ window.MERY_CONTENT = {
         closing: 'Te quiero 🧡🌺',
         signature: 'Maider'
       },
-      media: [{ type: 'image', src: '../img/maider.png', alt: 'Fotografía recibida para el archivo de Maider', width: 2048, height: 1536 }]
+      media: [{ type: 'image', src: './media/maider.png', alt: 'Fotografía recibida para el archivo de Maider', width: 2048, height: 1536 }]
     },
     {
       id: 'xabi',
@@ -58,7 +58,7 @@ window.MERY_CONTENT = {
       sourceBasis: 'Identificación provisional por nombre de archivo',
       status: 'dedicatoria pendiente',
       variant: 'landscape',
-      media: [{ type: 'image', src: '../img/xabi.png', alt: 'Fotografía recibida para el archivo de Xabi', width: 2048, height: 1536 }]
+      media: [{ type: 'image', src: './media/xabi.png', alt: 'Fotografía recibida para el archivo de Xabi', width: 2048, height: 1536 }]
     },
     {
       id: 'lola',
@@ -81,16 +81,16 @@ window.MERY_CONTENT = {
         signature: 'Lola'
       },
       media: [
-        { type: 'image', src: '../img/lola.jpeg', alt: 'Fotografía recibida para el archivo de Lola', width: 2048, height: 1152 },
-        { type: 'image', src: '../img/lola2.jpeg', alt: 'Segunda fotografía recibida para el archivo de Lola', width: 2048, height: 1536 }
+        { type: 'image', src: './media/lola.jpeg', alt: 'Fotografía recibida para el archivo de Lola', width: 2048, height: 1152 },
+        { type: 'image', src: './media/lola2.jpeg', alt: 'Segunda fotografía recibida para el archivo de Lola', width: 2048, height: 1536 }
       ]
     }
   ],
   collectiveArchive: [
-    { src: '../img/alba/alba2.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 2048, height: 1536 },
-    { src: '../img/idoia/3.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 720, height: 540 },
-    { src: '../img/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 2048, height: 1536 },
-    { src: '../img/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 1600, height: 899 }
+    { src: './media/alba/alba2.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 2048, height: 1536 },
+    { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 720, height: 540 },
+    { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 2048, height: 1536 },
+    { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 1600, height: 899 }
   ],
   friendArchives: [
     {
@@ -113,12 +113,12 @@ window.MERY_CONTENT = {
         signature: 'Alba'
       },
       photos: [
-        { src: '../img/alba/alba2.jpeg', alt: 'Fotografía del archivo recibido de Alba', width: 2048, height: 1536 },
-        { src: '../img/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía del archivo recibido de Alba', width: 2048, height: 1536 }
+        { src: './media/alba/alba2.jpeg', alt: 'Fotografía del archivo recibido de Alba', width: 2048, height: 1536 },
+        { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía del archivo recibido de Alba', width: 2048, height: 1536 }
       ],
       videos: [
-        { src: '../img/alba/videoalba.mp4', label: 'Vídeo recibido · 6 s', width: 1024, height: 576 },
-        { src: '../img/alba/videoalba2.mp4', label: 'Vídeo recibido · 8 s', width: 576, height: 1024 }
+        { src: './media/alba/videoalba.mp4', label: 'Vídeo recibido · 6 s', width: 1024, height: 576 },
+        { src: './media/alba/videoalba2.mp4', label: 'Vídeo recibido · 8 s', width: 576, height: 1024 }
       ]
     },
     {
@@ -146,21 +146,21 @@ window.MERY_CONTENT = {
         signature: 'Idoia'
       },
       photos: [
-        { src: '../img/idoia/2.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1199, height: 1600 },
-        { src: '../img/idoia/3.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 720, height: 540 },
-        { src: '../img/idoia/4.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 1200 },
-        { src: '../img/idoia/5.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 1200 },
-        { src: '../img/idoia/6.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
-        { src: '../img/idoia/7.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
-        { src: '../img/idoia/8.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
-        { src: '../img/idoia/9.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1599 },
-        { src: '../img/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 899 }
+        { src: './media/idoia/2.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1199, height: 1600 },
+        { src: './media/idoia/3.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 720, height: 540 },
+        { src: './media/idoia/4.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 1200 },
+        { src: './media/idoia/5.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 1200 },
+        { src: './media/idoia/6.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
+        { src: './media/idoia/7.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
+        { src: './media/idoia/8.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
+        { src: './media/idoia/9.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1599 },
+        { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 899 }
       ],
       videos: [
-        { src: '../img/idoia/v1.mp4', label: 'Vídeo recibido · 4 s', width: 1024, height: 576 },
-        { src: '../img/idoia/v2.mp4', label: 'Vídeo recibido · 13 s', width: 576, height: 928 },
-        { src: '../img/idoia/v3.mp4', label: 'Vídeo recibido · 3 s', width: 768, height: 576 },
-        { src: '../img/idoia/v4.mp4', label: 'Vídeo recibido · 9 s', width: 1024, height: 576 }
+        { src: './media/idoia/v1.mp4', label: 'Vídeo recibido · 4 s', width: 1024, height: 576 },
+        { src: './media/idoia/v2.mp4', label: 'Vídeo recibido · 13 s', width: 576, height: 928 },
+        { src: './media/idoia/v3.mp4', label: 'Vídeo recibido · 3 s', width: 768, height: 576 },
+        { src: './media/idoia/v4.mp4', label: 'Vídeo recibido · 9 s', width: 1024, height: 576 }
       ]
     }
   ],

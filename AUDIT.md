@@ -89,6 +89,7 @@ La dedicatoria firmada por Idoia ya se ha incorporado a la experiencia como cont
 - Se incorpora una página independiente para la cuadrilla en `dist/cuadrilla.html`, con una dirección playera y vacacional. Reutiliza la fuente central `dist/content.js` y reúne el material identificado de Alba, Maider e Idoia sin duplicar las dedicatorias.
 - El archivo especial utiliza 12 fotografías y 6 vídeos: Alba (2 fotografías, 2 vídeos), Maider (1 fotografía, sin vídeo identificado) e Idoia (9 fotografías, 4 vídeos). La imagen `img/maider.png` permanece en la raíz porque no existe una carpeta propia de Maider en el material auditado.
 - Se añade `img/quadrilla-beach.webp`, fondo ambiental generado para esta página. No sustituye ni modifica ninguna fotografía original.
+- Para GitHub Pages se replica el material necesario en `dist/media/`, porque el workflow publica únicamente `dist`; la carpeta `img/` original se conserva como fuente de trabajo.
 
 ## Estructura implementada
 
