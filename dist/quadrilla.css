@@ -181,8 +181,9 @@ h1 em, h2 em { color: var(--terracotta); font-style: normal; }
 .quadrilla-closing h2 { max-width: 12ch; margin: 0 auto 2rem; color: var(--terracotta); font-size: clamp(3rem, 6vw, 6.5rem); }
 .quadrilla-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.5rem 0 2rem; color: var(--ink-soft); border-top: 1px solid var(--line); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
 
-.reveal, .reveal-on-load { opacity: 0; transition: opacity 800ms var(--ease), transform 800ms var(--ease); transform: translateY(1rem); }
-.reveal.is-visible, .reveal-on-load.is-visible { opacity: 1; transform: translateY(0); }
+.reveal, .reveal-on-load { opacity: 1; transform: none; }
+.has-js .reveal, .has-js .reveal-on-load { opacity: 0; transition: opacity 800ms var(--ease), transform 800ms var(--ease); transform: translateY(1rem); }
+.has-js .reveal.is-visible, .has-js .reveal-on-load.is-visible { opacity: 1; transform: translateY(0); }
 .memory-dialog { width: min(92vw, 70rem); max-height: 92svh; padding: 1rem; color: var(--shell); background: var(--terracotta); border: 1px solid var(--champagne); }
 .memory-dialog::backdrop { background: rgba(62, 45, 54, 0.78); }
 .dialog-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.8rem; }

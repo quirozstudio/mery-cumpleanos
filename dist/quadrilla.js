@@ -1,4 +1,5 @@
 (function () {
+  document.documentElement.classList.add('has-js');
   const content = window.MERY_CONTENT;
   const archiveRoot = document.querySelector('#quadrilla-archives');
   const escapeHtml = (value) => String(value)

@@ -709,12 +709,19 @@ h2 em {
 
 .reveal,
 .reveal-on-load {
-  opacity: 0;
-  transition: opacity 800ms var(--ease);
+  opacity: 1;
+  transform: none;
 }
 
-.reveal.is-visible,
-.reveal-on-load.is-visible { opacity: 1; }
+.has-js .reveal,
+.has-js .reveal-on-load {
+  opacity: 0;
+  transition: opacity 800ms var(--ease);
+  transform: none;
+}
+
+.has-js .reveal.is-visible,
+.has-js .reveal-on-load.is-visible { opacity: 1; }
 
 .reveal-on-load:nth-child(2) { transition-delay: 120ms; }
 
