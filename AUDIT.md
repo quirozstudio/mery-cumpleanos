@@ -25,7 +25,9 @@ Publicación: no realizada en esta fase
 
 La dedicatoria firmada por Cristina ya se ha incorporado a su ficha individual como contenido recibido. La composición definitiva y el orden del bloque de dedicatorias siguen pendientes.
 
-La dedicatoria firmada por Maider ya se ha incorporado a su ficha individual como contenido recibido. La composición definitiva y el orden del bloque de dedicatorias siguen pendientes.
+Maider conserva en su ficha individual únicamente el cierre `Te quiero 🧡🌺`, tal como indicó el usuario.
+
+La dedicatoria larga recibida posteriormente se asigna a Xabi por confirmación expresa del usuario y se incorpora a su ficha individual.
 
 La dedicatoria firmada por Lola se ha incorporado. En la primera revisión no se había localizado una imagen asociada; posteriormente el usuario confirmó que las fotografías estaban en la carpeta.
 

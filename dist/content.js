@@ -38,6 +38,21 @@ window.MERY_CONTENT = {
       variant: 'landscape',
       dedication: {
         type: 'personal',
+        greeting: '',
+        paragraphs: [],
+        closing: 'Te quiero 🧡🌺',
+        signature: 'Maider'
+      },
+      media: [{ type: 'image', src: './media/maider.webp', alt: 'Fotografía asociada a Maider', width: 2048, height: 1536 }]
+    },
+    {
+      id: 'xabi',
+      name: 'Xabi',
+      sourceBasis: 'Identificación confirmada por la dedicatoria recibida',
+      status: 'Una dedicatoria para ti',
+      variant: 'landscape',
+      dedication: {
+        type: 'personal',
         greeting: '¡Muchas felicidades Mery',
         paragraphs: [
           'Quiero desearte lo mejor en tu día de cumpleaños',
@@ -48,16 +63,8 @@ window.MERY_CONTENT = {
           'Espero que la vida te devuelva multiplicado todo lo bueno que das'
         ],
         closing: 'Te quiero 🧡🌺',
-        signature: 'Maider'
+        signature: 'Xabi'
       },
-      media: [{ type: 'image', src: './media/maider.webp', alt: 'Fotografía asociada a Maider', width: 2048, height: 1536 }]
-    },
-    {
-      id: 'xabi',
-      name: 'Xabi',
-      sourceBasis: 'Identificación provisional por nombre de archivo',
-      status: 'Aquí guardaremos sus palabras',
-      variant: 'landscape',
       media: [{ type: 'image', src: './media/xabi.webp', alt: 'Fotografía asociada a Xabi', width: 2048, height: 1536 }]
     },
     {

@@ -39,9 +39,9 @@
     videos: []
   } : null;
   const entries = [
+    maiderEntry,
     friendArchives.find((archive) => archive.id === 'alba'),
-    friendArchives.find((archive) => archive.id === 'idoia'),
-    maiderEntry
+    friendArchives.find((archive) => archive.id === 'idoia')
   ].filter(Boolean);
 
   archiveRoot.innerHTML = entries.map((entry, entryIndex) => `
