@@ -19,7 +19,8 @@
   const heroIntro = document.querySelector('#hero-intro');
   const heroLove = document.querySelector('#hero-love');
   const heroCta = document.querySelector('#hero-cta');
-  const heroCover = document.querySelector('#hero-cover');
+  const heroVideo = document.querySelector('#hero-video');
+  const heroVideoSource = document.querySelector('#hero-video-source');
   const heroCoverLabel = document.querySelector('#hero-cover-label');
   const heroCaption = document.querySelector('#hero-caption');
   const collectiveGrid = document.querySelector('#collective-grid');
@@ -87,8 +88,10 @@
   heroIntro.textContent = content.site.home.lead;
   heroLove.textContent = content.site.home.note;
   heroCta.textContent = content.site.home.cta;
-  heroCover.src = content.site.home.image;
-  heroCover.alt = content.site.home.alt;
+  heroVideo.poster = content.site.home.poster;
+  heroVideo.setAttribute('aria-label', content.site.home.alt);
+  heroVideoSource.src = content.site.home.video;
+  heroVideo.load();
   heroCoverLabel.textContent = content.site.home.label;
   heroCaption.textContent = content.site.home.caption;
 

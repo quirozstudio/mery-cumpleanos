@@ -16,9 +16,10 @@ window.MERY_CONTENT = {
       lead: 'Hay personas que hacen más bonito el camino. Y tú eres una de ellas.',
       note: 'Aquí empieza todo lo que queremos decirte.',
       cta: 'Ver nuestros recuerdos',
-      image: './media/grupo2.jpeg',
-      alt: 'Mery junto a sus compañeros',
-      label: 'Un recuerdo compartido',
+      video: './media/videomerybailando.mp4',
+      poster: './media/mery-bailando-poster.webp',
+      alt: 'Vídeo de Mery bailando',
+      label: 'Mery, siempre ella',
       caption: 'La historia empieza aquí.'
     },
     cover: {
