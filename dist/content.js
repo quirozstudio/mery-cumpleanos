@@ -51,21 +51,6 @@ window.MERY_CONTENT = {
       media: [{ type: 'image', src: './media/CRISTINA.webp', alt: 'Fotografía asociada a Cristina', width: 1473, height: 1194 }]
     },
     {
-      id: 'maider',
-      name: 'Maider',
-      sourceBasis: 'Identificación provisional por nombre de archivo',
-      status: 'Una dedicatoria para ti',
-      variant: 'landscape',
-      dedication: {
-        type: 'personal',
-        greeting: '',
-        paragraphs: [],
-        closing: 'Te quiero 🧡🌺',
-        signature: 'Maider'
-      },
-      media: [{ type: 'image', src: './media/maider.webp', alt: 'Fotografía asociada a Maider', width: 2048, height: 1536 }]
-    },
-    {
       id: 'xabi',
       name: 'Xabi',
       sourceBasis: 'Identificación confirmada por la dedicatoria recibida',
@@ -149,10 +134,24 @@ window.MERY_CONTENT = {
     { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 899 },
     { src: './media/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Todos juntos', width: 1600, height: 1200 },
     { src: './media/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'Un momento compartido', width: 2048, height: 1153 },
-    { type: 'video', src: './media/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 },
-    { type: 'video', src: './media/videomerybailando.mp4', alt: 'Vídeo de Mery bailando', label: 'Vídeo · Mery bailando', width: 464, height: 832 }
+    { type: 'video', src: './media/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 }
   ],
   friendArchives: [
+    {
+      id: 'maider',
+      name: 'Maider',
+      sourceBasis: 'Agrupación confirmada por la cuadrilla',
+      note: 'Un recuerdo y unas palabras solo para ti.',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [],
+        closing: 'Te quiero 🧡🌺',
+        signature: 'Maider'
+      },
+      photos: [{ src: './media/maider.webp', alt: 'Fotografía compartida por Maider', width: 2048, height: 1536 }],
+      videos: []
+    },
     {
       id: 'alba',
       name: 'Alba',

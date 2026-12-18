@@ -29,17 +29,9 @@
       </p>
     </section>` : '';
 
-  const friendArchives = content.friendArchives.filter((archive) => ['alba', 'idoia'].includes(archive.id));
-  const maider = content.individualArchive.find((person) => person.id === 'maider');
-  const maiderEntry = maider ? {
-    id: 'maider',
-    name: maider.name,
-    dedication: maider.dedication,
-    photos: maider.media || [],
-    videos: []
-  } : null;
+  const friendArchives = content.friendArchives.filter((archive) => ['maider', 'alba', 'idoia'].includes(archive.id));
   const entries = [
-    maiderEntry,
+    friendArchives.find((archive) => archive.id === 'maider'),
     friendArchives.find((archive) => archive.id === 'alba'),
     friendArchives.find((archive) => archive.id === 'idoia')
   ].filter(Boolean);
