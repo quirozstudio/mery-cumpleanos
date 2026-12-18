@@ -28,6 +28,8 @@ La URL local solo funciona mientras el servidor esté activo en este equipo.
 - `dist/styles.css`: sistema visual responsive, animaciones y accesibilidad.
 - `dist/app.js`: renderizado, navegación, galería y reproducción de vídeo bajo interacción.
 - `dist/content.js`: fuente centralizada para incorporar personas, textos y recursos.
+- `dist/persona.html`: plantilla reutilizable para abrir una carta individual mediante `?id=...`.
+- `dist/persona.js` y `dist/persona.css`: renderizado y composición común de cada capítulo personal.
 - `dist/cuadrilla.html`: página especial de la cuadrilla de Alba, Maider e Idoia.
 - `dist/quadrilla.js` y `dist/quadrilla.css`: composición narrativa y sistema visual de esa página, reutilizando la fuente central.
 - `dist/media/`: copia de publicación de los recursos multimedia; los originales se conservan en `img/`.

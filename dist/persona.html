@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#93546C" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="description" content="Una carta escrita con cariño para Mery." />
+    <title>Para ti, Mery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=4" />
+    <link rel="stylesheet" href="./persona.css?v=1" />
+    <script src="./content.js?v=4"></script>
+    <script defer src="./persona.js?v=1"></script>
+  </head>
+  <body class="person-page">
+    <a class="skip-link" href="#carta">Saltar a la carta</a>
+
+    <div class="experience-shell">
+      <header class="site-header">
+        <a class="brand" href="./#inicio" aria-label="Volver al inicio">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-name">PARA TI, MERY</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span>Menú</span>
+          <span class="nav-toggle-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Navegación de la experiencia">
+          <a href="./#dedicatorias">Dedicatorias</a>
+          <a href="./#amigas">Amigas</a>
+          <a href="./cuadrilla.html">Cuadrilla</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="person-hero" aria-labelledby="person-title">
+          <div class="person-hero-copy reveal-on-load">
+            <p class="eyebrow" id="person-eyebrow">Una carta para Mery</p>
+            <h1 id="person-title">Una voz para<br /><em>Mery.</em></h1>
+            <p class="person-hero-lead" id="person-lead"></p>
+            <a class="primary-link" href="./#dedicatorias">
+              <span>Volver a dedicatorias</span>
+              <span class="primary-link-mark" aria-hidden="true">↙</span>
+            </a>
+          </div>
+
+          <figure class="person-hero-photo reveal-on-load" id="person-hero-photo"></figure>
+        </section>
+
+        <section class="person-content section-wrap" id="carta" aria-labelledby="person-content-title">
+          <div class="person-content-heading reveal">
+            <p class="section-kicker">Carta para Mery</p>
+            <h2 id="person-content-title">Palabras que<br /><em>se quedan.</em></h2>
+          </div>
+          <div id="person-dedication"></div>
+          <div class="person-gallery-section" id="person-gallery-section">
+            <div class="person-subheading">
+              <p class="section-kicker">Recuerdos</p>
+              <h2>Fotografías<br /><em>compartidas.</em></h2>
+            </div>
+            <div class="person-gallery-grid" id="person-gallery"></div>
+          </div>
+          <div class="person-videos-section" id="person-videos-section">
+            <div class="person-subheading">
+              <p class="section-kicker">Movimiento</p>
+              <h2>Momentos<br /><em>que vuelven.</em></h2>
+            </div>
+            <div class="person-video-grid" id="person-videos"></div>
+          </div>
+          <div class="person-back-row reveal">
+            <a class="primary-link" href="./#dedicatorias">
+              <span>Ver todas las dedicatorias</span>
+              <span class="primary-link-mark" aria-hidden="true">↙</span>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>Para Mery</span>
+        <span>Hecho para ti, Mery</span>
+      </footer>
+    </div>
+
+    <dialog class="media-dialog" id="media-dialog" aria-labelledby="media-dialog-title">
+      <div class="dialog-bar">
+        <p id="media-dialog-title">Recuerdo compartido</p>
+        <button class="dialog-close" type="button" aria-label="Cerrar imagen">Cerrar</button>
+      </div>
+      <img id="dialog-image" src="" alt="" />
+    </dialog>
+  </body>
+</html>

@@ -14,7 +14,7 @@
       <button class="media-button" type="button" data-media-src="${escapeHtml(media.src)}" data-media-alt="${escapeHtml(media.alt)}" aria-label="Abrir fotografía ${index + 1}">
         <img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />
       </button>
-      <figcaption>Fotografía ${String(index + 1).padStart(2, '0')}</figcaption>
+      <figcaption>Recuerdo ${String(index + 1).padStart(2, '0')}</figcaption>
     </figure>`;
 
   const dedicationBlock = (dedication) => dedication ? `
@@ -31,16 +31,17 @@
 
   const friendArchives = content.friendArchives.filter((archive) => ['alba', 'idoia'].includes(archive.id));
   const maider = content.individualArchive.find((person) => person.id === 'maider');
+  const maiderEntry = maider ? {
+    id: 'maider',
+    name: maider.name,
+    dedication: maider.dedication,
+    photos: maider.media || [],
+    videos: []
+  } : null;
   const entries = [
     friendArchives.find((archive) => archive.id === 'alba'),
-    maider ? {
-      id: 'maider',
-      name: maider.name,
-      dedication: maider.dedication,
-      photos: maider.media || [],
-      videos: []
-    } : null,
-    friendArchives.find((archive) => archive.id === 'idoia')
+    friendArchives.find((archive) => archive.id === 'idoia'),
+    maiderEntry
   ].filter(Boolean);
 
   archiveRoot.innerHTML = entries.map((entry, entryIndex) => `
@@ -50,7 +51,7 @@
           <span class="entry-index">0${entryIndex + 1}</span>
           <h3>${escapeHtml(entry.name)}</h3>
         </div>
-        <p class="entry-count">${entry.photos.length} ${entry.photos.length === 1 ? 'fotografía' : 'fotografías'}${entry.videos.length ? ` · ${entry.videos.length} ${entry.videos.length === 1 ? 'vídeo' : 'vídeos'}` : ''}</p>
+        <p class="entry-count">Un capítulo hecho para ti</p>
       </header>
       <div class="entry-grid">
         <div class="entry-story">
@@ -65,7 +66,7 @@
               ${entry.videos.map((video, index) => `
                 <figure class="memory-video">
                   <video controls playsinline preload="metadata" width="${video.width}" height="${video.height}" src="${escapeHtml(video.src)}"></video>
-                  <figcaption>Vídeo ${String(index + 1).padStart(2, '0')}</figcaption>
+                  <figcaption>Momento ${String(index + 1).padStart(2, '0')}</figcaption>
                 </figure>`).join('')}
             </div>` : ''}
         </div>

@@ -1,7 +1,7 @@
 window.MERY_CONTENT = {
   site: {
     title: 'Para ti, Mery',
-    intro: 'Un espacio para reunir fotografías, palabras y recuerdos compartidos.',
+    intro: 'Un pequeño rincón hecho para recordarte cuánto te queremos.',
     cover: {
       src: './media/mery-qr-final.png',
       alt: 'Lámina de bienvenida preparada para Mery',
@@ -13,7 +13,7 @@ window.MERY_CONTENT = {
       id: 'cristina',
       name: 'Cristina',
       sourceBasis: 'Identificación provisional por nombre de archivo',
-      status: 'dedicatoria recibida · composición pendiente',
+      status: 'Una dedicatoria para ti',
       variant: 'portrait',
       dedication: {
         type: 'personal',
@@ -28,13 +28,13 @@ window.MERY_CONTENT = {
         closing: '',
         signature: 'Cristina'
       },
-      media: [{ type: 'image', src: './media/CRISTINA.png', alt: 'Fotografía recibida para el archivo de Cristina', width: 1473, height: 1194 }]
+      media: [{ type: 'image', src: './media/CRISTINA.png', alt: 'Fotografía asociada a Cristina', width: 1473, height: 1194 }]
     },
     {
       id: 'maider',
       name: 'Maider',
       sourceBasis: 'Identificación provisional por nombre de archivo',
-      status: 'dedicatoria recibida · composición pendiente',
+      status: 'Una dedicatoria para ti',
       variant: 'landscape',
       dedication: {
         type: 'personal',
@@ -50,21 +50,21 @@ window.MERY_CONTENT = {
         closing: 'Te quiero 🧡🌺',
         signature: 'Maider'
       },
-      media: [{ type: 'image', src: './media/maider.png', alt: 'Fotografía recibida para el archivo de Maider', width: 2048, height: 1536 }]
+      media: [{ type: 'image', src: './media/maider.png', alt: 'Fotografía asociada a Maider', width: 2048, height: 1536 }]
     },
     {
       id: 'xabi',
       name: 'Xabi',
       sourceBasis: 'Identificación provisional por nombre de archivo',
-      status: 'dedicatoria pendiente',
+      status: 'Aquí guardaremos sus palabras',
       variant: 'landscape',
-      media: [{ type: 'image', src: './media/xabi.png', alt: 'Fotografía recibida para el archivo de Xabi', width: 2048, height: 1536 }]
+      media: [{ type: 'image', src: './media/xabi.png', alt: 'Fotografía asociada a Xabi', width: 2048, height: 1536 }]
     },
     {
       id: 'lola',
       name: 'Lola',
       sourceBasis: 'Identificación por firma de la dedicatoria; no hay fotografía asociada en el material auditado',
-      status: 'dedicatoria recibida · composición pendiente',
+      status: 'Una dedicatoria para ti',
       variant: 'text',
       dedication: {
         type: 'personal',
@@ -81,23 +81,52 @@ window.MERY_CONTENT = {
         signature: 'Lola'
       },
       media: [
-        { type: 'image', src: './media/lola.jpeg', alt: 'Fotografía recibida para el archivo de Lola', width: 2048, height: 1152 },
-        { type: 'image', src: './media/lola2.jpeg', alt: 'Segunda fotografía recibida para el archivo de Lola', width: 2048, height: 1536 }
+        { type: 'image', src: './media/lola.jpeg', alt: 'Fotografía compartida por Lola', width: 2048, height: 1152 },
+        { type: 'image', src: './media/lola2.jpeg', alt: 'Segunda fotografía compartida por Lola', width: 2048, height: 1536 }
+      ]
+    },
+    {
+      id: 'patri',
+      name: 'Patri',
+      sourceBasis: 'Identificación confirmada por el mensaje recibido y la carpeta de Patri',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: '¡Hola, mi gordiii! ❤️',
+        paragraphs: [
+          'Primero de todo, muchísimas, muchísimas felicidades!! 27 añazos ya!!Madre mía, cómo pasa el tiempo!!',
+          'Me gustaría empezar este texto con una pequeña descripción de cómo te ven mis ojos: una mujercita de corazón enorme, bondadosa y detallista, fuerte como ella sola y con unas ganas inmensas de comerse el mundo. No sabes lo feliz que me hace tenerte en mi vida, como compañera, amiga y jefa de vez en cuando (jajajaja).',
+          'Gracias, esa es la palabra que más me viene a la cabeza cuando pienso en ti. Gracias por apoyarme y escucharme siempre que lo necesito, por ser mi compañera de fiestas y bailoteos, por darme un abrazo cuando las lágrimas pueden conmigo y, sobre todo, por estar ahí, siempre y sin condiciones.',
+          'Gracias por todas esas rutas por el monte, los días de playa, las noches de bingo, las cenas, las risas y tantos momentos que hemos compartido juntas.',
+          'Gracias por todo lo que me aportas, por la persona que eres y por hacer que compartir el día a día contigo sea tan bonito.',
+          'Nos quedan muchísimos años de aventuras, planes improvisados, risas, confidencias y, por supuesto, muchos vinitos acompañados de unas buenas aceitunas.'
+        ],
+        closing: 'Te quiero muchísimo, amiga!!❤️ Que la vida nos siga regalando mil momentos juntas!!',
+        signature: 'Patri'
+      },
+      media: [
+        { type: 'image', src: './media/patri/patri1.jpeg', alt: 'Fotografía compartida por Patri', width: 1200, height: 1599 },
+        { type: 'image', src: './media/patri/patri2.jpeg', alt: 'Fotografía compartida por Patri', width: 1600, height: 1200 },
+        { type: 'image', src: './media/patri/patri3.jpeg', alt: 'Fotografía compartida por Patri', width: 1600, height: 1200 },
+        { type: 'image', src: './media/patri/patri4.jpeg', alt: 'Fotografía compartida por Patri', width: 1200, height: 1600 },
+        { type: 'image', src: './media/patri/patri5.jpeg', alt: 'Fotografía compartida por Patri', width: 1536, height: 2048 },
+        { type: 'image', src: './media/patri/patri6.jpeg', alt: 'Fotografía compartida por Patri', width: 1536, height: 2048 }
       ]
     }
   ],
   collectiveArchive: [
-    { src: './media/alba/alba2.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 2048, height: 1536 },
-    { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 720, height: 540 },
-    { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 2048, height: 1536 },
-    { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida del archivo recibido', label: 'Recuerdo compartido', width: 1600, height: 899 }
+    { src: './media/alba/alba2.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 2048, height: 1536 },
+    { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 720, height: 540 },
+    { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 2048, height: 1536 },
+    { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 899 }
   ],
   friendArchives: [
     {
       id: 'alba',
       name: 'Alba',
       sourceBasis: 'Agrupación provisional por carpeta',
-      note: 'Dedicatoria recibida. La composición narrativa y el orden quedan pendientes.',
+      note: 'Un capítulo lleno de fotos, palabras y cariño.',
       dedication: {
         type: 'personal',
         greeting: 'Mery ❤️',
@@ -113,8 +142,8 @@ window.MERY_CONTENT = {
         signature: 'Alba'
       },
       photos: [
-        { src: './media/alba/alba2.jpeg', alt: 'Fotografía del archivo recibido de Alba', width: 2048, height: 1536 },
-        { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía del archivo recibido de Alba', width: 2048, height: 1536 }
+        { src: './media/alba/alba2.jpeg', alt: 'Fotografía compartida por Alba', width: 2048, height: 1536 },
+        { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida por Alba', width: 2048, height: 1536 }
       ],
       videos: [
         { src: './media/alba/videoalba.mp4', label: 'Vídeo recibido · 6 s', width: 1024, height: 576 },
@@ -125,7 +154,7 @@ window.MERY_CONTENT = {
       id: 'idoia',
       name: 'Idoia',
       sourceBasis: 'Agrupación provisional por carpeta',
-      note: 'Dedicatoria recibida. La composición narrativa y el orden quedan pendientes.',
+      note: 'Un capítulo lleno de fotos, palabras y cariño.',
       dedication: {
         type: 'personal',
         greeting: 'Mery',
@@ -146,15 +175,15 @@ window.MERY_CONTENT = {
         signature: 'Idoia'
       },
       photos: [
-        { src: './media/idoia/2.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1199, height: 1600 },
-        { src: './media/idoia/3.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 720, height: 540 },
-        { src: './media/idoia/4.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 1200 },
-        { src: './media/idoia/5.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 1200 },
-        { src: './media/idoia/6.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
-        { src: './media/idoia/7.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
-        { src: './media/idoia/8.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1600 },
-        { src: './media/idoia/9.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1200, height: 1599 },
-        { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía del archivo recibido de Idoia', width: 1600, height: 899 }
+        { src: './media/idoia/2.jpeg', alt: 'Fotografía compartida por Idoia', width: 1199, height: 1600 },
+        { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida por Idoia', width: 720, height: 540 },
+        { src: './media/idoia/4.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 1200 },
+        { src: './media/idoia/5.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 1200 },
+        { src: './media/idoia/6.jpeg', alt: 'Fotografía compartida por Idoia', width: 1200, height: 1600 },
+        { src: './media/idoia/7.jpeg', alt: 'Fotografía compartida por Idoia', width: 1200, height: 1600 },
+        { src: './media/idoia/8.jpeg', alt: 'Fotografía compartida por Idoia', width: 1200, height: 1600 },
+        { src: './media/idoia/9.jpeg', alt: 'Fotografía compartida por Idoia', width: 1200, height: 1599 },
+        { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 899 }
       ],
       videos: [
         { src: './media/idoia/v1.mp4', label: 'Vídeo recibido · 4 s', width: 1024, height: 576 },
@@ -165,8 +194,8 @@ window.MERY_CONTENT = {
     }
   ],
   closing: {
-    status: 'pendiente',
-    title: 'La dedicatoria colectiva ocupará este lugar.',
-    note: 'La experiencia queda preparada para recibirla cuando esté lista.'
+    status: 'Con todo nuestro cariño',
+    title: 'Qué suerte tenerte, Mery.',
+    note: 'Este regalo nace de todas las personas que te quieren y de los recuerdos que todavía nos quedan por crear contigo.'
   }
 };

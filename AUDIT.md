@@ -31,6 +31,19 @@ La dedicatoria firmada por Lola se ha incorporado. En la primera revisión no se
 
 Actualización posterior: las dos fotografías de Lola ya han sido localizadas y asociadas a su ficha.
 
+### Identificación confirmada por mensaje y carpeta: Patri
+
+| Archivo | Tipo y dimensiones |
+| --- | --- |
+| `img/patri/patri1.jpeg` | JPEG, 1200 × 1599 |
+| `img/patri/patri2.jpeg` | JPEG, 1600 × 1200 |
+| `img/patri/patri3.jpeg` | JPEG, 1600 × 1200 |
+| `img/patri/patri4.jpeg` | JPEG, 1200 × 1600 |
+| `img/patri/patri5.jpeg` | JPEG, 1536 × 2048 |
+| `img/patri/patri6.jpeg` | JPEG, 1536 × 2048 |
+
+La atribución a Patri procede del mensaje recibido y del nombre de la carpeta. Se incorporan las seis fotografías y su dedicatoria como capítulo individual.
+
 ### Agrupación provisional por carpeta: Alba
 
 | Archivo | Tipo y dimensiones | Duración |
@@ -90,15 +103,18 @@ La dedicatoria firmada por Idoia ya se ha incorporado a la experiencia como cont
 - El archivo especial utiliza 12 fotografías y 6 vídeos: Alba (2 fotografías, 2 vídeos), Maider (1 fotografía, sin vídeo identificado) e Idoia (9 fotografías, 4 vídeos). La imagen `img/maider.png` permanece en la raíz porque no existe una carpeta propia de Maider en el material auditado.
 - Se añade `img/quadrilla-beach.webp`, fondo ambiental generado para esta página. No sustituye ni modifica ninguna fotografía original.
 - Para GitHub Pages se replica el material necesario en `dist/media/`, porque el workflow publica únicamente `dist`; la carpeta `img/` original se conserva como fuente de trabajo.
+- Se incorpora Patri como registro individual confirmado por el mensaje recibido y la carpeta `img/patri/`. El archivo contiene 6 fotografías; no se asigna a la cuadrilla de Alba, Maider e Idoia porque esa relación no ha sido indicada.
+- La navegación de dedicatorias se reorganiza en capítulos individuales mediante la plantilla reutilizable `dist/persona.html?id=...`. El índice principal conserva solo las entradas y cada capítulo reúne su dedicatoria, fotografías y vídeos sin duplicar la arquitectura.
 
 ## Estructura implementada
 
 1. Portada y acceso al recorrido.
 2. Archivo compartido con fotografías reales recibidas.
-3. Registros individuales preparados para Cristina, Maider y Xabi.
-4. Capítulo audiovisual adaptable para Alba e Idoia.
-5. Cierre reservado para la dedicatoria colectiva.
-6. Fuente central de contenido en `dist/content.js`, separada de la arquitectura de renderizado.
+3. Índice de nombres con acceso a capítulos individuales para Cristina, Maider, Xabi, Lola, Patri, Alba e Idoia.
+4. Plantilla `dist/persona.html` con fondo, tipografías, dedicatoria, galería y vídeos adaptables por persona.
+5. Capítulo audiovisual especial de la cuadrilla en `dist/cuadrilla.html`.
+6. Cierre reservado para la dedicatoria colectiva.
+7. Fuente central de contenido en `dist/content.js`, separada de la arquitectura de renderizado.
 
 ## Privacidad y publicación
 

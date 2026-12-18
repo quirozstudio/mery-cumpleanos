@@ -28,6 +28,19 @@
       <img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />
     </button>`;
 
+  const personMedia = (person) => person.media || person.photos || [];
+
+  const personStatusLabel = (person) => person.dedication
+    ? 'Una dedicatoria para ti'
+    : 'Aquí guardaremos sus palabras';
+
+  const personPreview = (person) => {
+    const media = personMedia(person);
+    if (!media.length) return '<span class="person-media-placeholder" role="status">Fotografía pendiente</span>';
+    return `<span class="person-media-gallery">${media.slice(0, 3).map((item) => `
+      <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.alt)}" width="${item.width}" height="${item.height}" loading="lazy" decoding="async" />`).join('')}</span>`;
+  };
+
   const dedicationBlock = (dedication) => dedication ? `
     <section class="dedication-card" aria-label="Dedicatoria de ${escapeHtml(dedication.signature)}">
       ${dedication.greeting ? `<p class="dedication-greeting">${escapeHtml(dedication.greeting)}</p>` : ''}
@@ -39,10 +52,6 @@
         <strong>${escapeHtml(dedication.signature)}</strong>
       </p>
     </section>` : '';
-
-  const personMediaBlock = (person) => person.media?.length
-    ? `<div class="person-media-gallery">${person.media.map((media) => imageButton(media, 'person-image')).join('')}</div>`
-    : '<div class="person-media-placeholder" role="status">Fotografía pendiente</div>';
 
   heroIntro.textContent = content.site.intro;
   heroCover.src = content.site.cover.src;
@@ -56,41 +65,35 @@
     </figure>`).join('');
 
   peopleList.innerHTML = content.individualArchive.map((person, index) => `
-    <article class="person-record reveal">
+    <a class="person-record reveal" href="./persona.html?id=${encodeURIComponent(person.id)}">
       <span class="person-index">${String(index + 1).padStart(2, '0')}</span>
-      <h3 class="person-name">${escapeHtml(person.name)}</h3>
-      <div class="person-media">
-        ${personMediaBlock(person)}
-        <p class="person-status">${escapeHtml(person.status)}</p>
-      </div>
-      ${person.dedication ? `<div class="person-dedication">${dedicationBlock(person.dedication)}</div>` : ''}
-    </article>`).join('');
+      <span class="person-name">${escapeHtml(person.name)}</span>
+      <span class="person-media">
+        ${personPreview(person)}
+        <span class="person-status">${escapeHtml(personStatusLabel(person))}</span>
+      </span>
+      <span class="person-open">Abrir carta <span aria-hidden="true">↗</span></span>
+    </a>`).join('');
 
-  friendArchives.innerHTML = content.friendArchives.map((archive) => `
-    <article class="friend-archive reveal" data-variant="${escapeHtml(archive.id)}">
-      <div class="friend-archive-heading">
-        <div>
-          <p class="section-kicker">Archivo recibido</p>
-          <h3>${escapeHtml(archive.name)}</h3>
-        </div>
-        <p class="friend-archive-note">${escapeHtml(archive.note)}</p>
-      </div>
-      ${dedicationBlock(archive.dedication)}
-      <div class="friend-photo-grid">
-        ${archive.photos.map((media) => imageButton(media)).join('')}
-      </div>
-      <div class="video-strip">
-        ${archive.videos.map((video) => `
-          <figure class="video-card">
-            <video controls playsinline preload="metadata" width="${video.width}" height="${video.height}" src="${escapeHtml(video.src)}"></video>
-            <figcaption>${escapeHtml(video.label)}</figcaption>
-          </figure>`).join('')}
-      </div>
-    </article>`).join('');
+  friendArchives.innerHTML = `
+    <div class="quadrilla-teaser reveal">
+      <p class="section-kicker">Un rincón solo para vosotras</p>
+      <h3>Hay historias que merecen<br /><em>su propio lugar.</em></h3>
+      <p>Entra en la experiencia de la cuadrilla para descubrir fotografías, vídeos y palabras guardadas para Mery.</p>
+    </div>`;
 
   closingTitle.textContent = content.closing.title;
   closingNote.textContent = content.closing.note;
   closingStatus.textContent = content.closing.status;
+
+  if (window.location.hash) {
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        const target = document.getElementById(window.location.hash.slice(1));
+        if (target) target.scrollIntoView({ block: 'start' });
+      });
+    });
+  }
 
   const navToggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('.main-nav');
