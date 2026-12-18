@@ -30,7 +30,15 @@ window.MERY_CONTENT = {
       width: 576,
       height: 1024
     },
-    closingVideo: null,
+    closingVideo: {
+      src: './media/idoia/v1.mp4',
+      alt: 'Vídeo de Mery dando vueltas bajo la lluvia',
+      title: 'Mery, bajo la lluvia.',
+      note: 'Un instante para cerrar este recorrido con una sonrisa.',
+      caption: 'Un recuerdo solo para ti.',
+      width: 1024,
+      height: 576
+    },
     cover: {
       src: './media/mery-qr-final.webp',
       alt: 'Lámina de bienvenida preparada para Mery',
@@ -225,7 +233,6 @@ window.MERY_CONTENT = {
         { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 899 }
       ],
       videos: [
-        { src: './media/idoia/v1.mp4', label: 'Un momento juntas', width: 1024, height: 576 },
         { src: './media/idoia/v2.mp4', label: 'Risas que hablan por sí solas', width: 576, height: 928 },
         { src: './media/idoia/v3.mp4', label: 'Siempre juntas en el camino', width: 768, height: 576 },
         { src: './media/idoia/v4.mp4', label: 'Un recuerdo que vuelve', width: 1024, height: 576 }
