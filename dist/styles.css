@@ -198,6 +198,16 @@ h2 em {
   font-size: clamp(1rem, 1.45vw, 1.18rem);
 }
 
+.hero-love {
+  max-width: 23rem;
+  margin: -0.8rem 0 2.2rem;
+  color: var(--burgundy);
+  font-family: var(--hand);
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  line-height: 1.05;
+  transform: rotate(-3deg);
+}
+
 .primary-link {
   display: inline-flex;
   align-items: center;

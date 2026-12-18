@@ -7,6 +7,7 @@
 
   const content = window.MERY_CONTENT;
   const heroIntro = document.querySelector('#hero-intro');
+  const heroLove = document.querySelector('#hero-love');
   const heroCover = document.querySelector('#hero-cover');
   const heroCoverLabel = document.querySelector('#hero-cover-label');
   const collectiveGrid = document.querySelector('#collective-grid');
@@ -54,6 +55,7 @@
     </section>` : '';
 
   heroIntro.textContent = content.site.intro;
+  heroLove.textContent = content.site.love;
   heroCover.src = content.site.cover.src;
   heroCover.alt = content.site.cover.alt;
   heroCoverLabel.textContent = content.site.cover.label;
