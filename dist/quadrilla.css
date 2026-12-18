@@ -154,10 +154,9 @@ h1 em, h2 em { color: var(--terracotta); font-style: normal; }
 .quadrilla-list { display: grid; gap: clamp(5rem, 11vw, 10rem); }
 .quadrilla-entry { padding-top: 2rem; border-top: 1px solid var(--line); }
 .entry-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2.5rem; }
-.entry-name-wrap { display: flex; align-items: baseline; gap: 1rem; }
-.entry-index { color: var(--sea); font-family: var(--serif); font-size: 1.4rem; }
+.entry-name-wrap { min-width: 0; }
 .entry-heading h3 { margin: 0; color: var(--terracotta); font-size: clamp(3.8rem, 7vw, 7rem); }
-.entry-count { margin: 0 0 0.5rem; color: var(--ink-soft); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.entry-note { max-width: 17rem; margin: 0 0 0.5rem; color: var(--terracotta); font-family: var(--hand); font-size: 1.5rem; line-height: 1; text-align: right; transform: rotate(-2deg); }
 .entry-grid { display: grid; grid-template-columns: minmax(15rem, 0.55fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
 .entry-story { min-width: 0; }
 .dedication-card { padding: clamp(1.5rem, 4vw, 3rem); color: var(--ink); background: rgba(255, 250, 244, 0.8); border-top: 3px solid var(--champagne); box-shadow: 1rem 1rem 0 rgba(210, 183, 141, 0.25); backdrop-filter: blur(12px); }
@@ -172,7 +171,8 @@ h1 em, h2 em { color: var(--terracotta); font-style: normal; }
 .media-button { display: block; width: 100%; padding: 0; overflow: hidden; color: inherit; background: none; border: 0; cursor: zoom-in; }
 .media-button img { display: block; width: 100%; height: auto; filter: saturate(0.92); transition: transform 500ms var(--ease), filter 300ms ease; }
 .media-button:hover img, .media-button:focus-visible img { filter: saturate(1.08); transform: scale(1.025); }
-.memory-photo figcaption, .memory-video figcaption { padding-top: 0.55rem; color: var(--sea); font-size: 0.64rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.memory-photo figcaption { padding-top: 0.55rem; color: var(--ink-soft); font-size: 0.78rem; }
+.memory-video figcaption { padding-top: 0.55rem; color: var(--terracotta); font-family: var(--hand); font-size: 1.25rem; line-height: 1; }
 .video-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; margin-top: 2.5rem; }
 .memory-video { margin: 0; }
 .memory-video video { display: block; width: 100%; height: auto; background: var(--ink); }
@@ -205,7 +205,7 @@ h1 em, h2 em { color: var(--terracotta); font-style: normal; }
   .archive-heading { display: block; margin-bottom: 3.5rem; }
   .archive-heading > p { margin-top: 1.3rem; }
   .entry-heading { display: block; }
-  .entry-count { margin-top: 1rem; }
+  .entry-note { margin-top: 1rem; text-align: left; }
   .entry-grid { display: block; }
   .entry-media { margin-top: 2.8rem; }
   .memory-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }

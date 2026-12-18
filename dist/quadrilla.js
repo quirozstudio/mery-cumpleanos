@@ -9,12 +9,12 @@
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#039;');
 
-  const photoButton = (media, index) => `
+  const photoButton = (media) => `
     <figure class="memory-photo">
-      <button class="media-button" type="button" data-media-src="${escapeHtml(media.src)}" data-media-alt="${escapeHtml(media.alt)}" aria-label="Abrir fotografía ${index + 1}">
+      <button class="media-button" type="button" data-media-src="${escapeHtml(media.src)}" data-media-alt="${escapeHtml(media.alt)}" aria-label="Abrir fotografía">
         <img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />
       </button>
-      <figcaption>Recuerdo ${String(index + 1).padStart(2, '0')}</figcaption>
+      ${media.caption ? `<figcaption>${escapeHtml(media.caption)}</figcaption>` : ''}
     </figure>`;
 
   const dedicationBlock = (dedication) => dedication ? `
@@ -36,14 +36,13 @@
     friendArchives.find((archive) => archive.id === 'idoia')
   ].filter(Boolean);
 
-  archiveRoot.innerHTML = entries.map((entry, entryIndex) => `
+  archiveRoot.innerHTML = entries.map((entry) => `
     <article class="quadrilla-entry reveal" data-person="${escapeHtml(entry.id)}">
       <header class="entry-heading">
         <div class="entry-name-wrap">
-          <span class="entry-index">0${entryIndex + 1}</span>
           <h3>${escapeHtml(entry.name)}</h3>
         </div>
-        <p class="entry-count">Un capítulo hecho para ti</p>
+        ${entry.note ? `<p class="entry-note">${escapeHtml(entry.note)}</p>` : ''}
       </header>
       <div class="entry-grid">
         <div class="entry-story">
@@ -51,14 +50,14 @@
         </div>
         <div class="entry-media">
           <div class="memory-gallery">
-            ${entry.photos.map((media, index) => photoButton(media, index)).join('')}
+            ${entry.photos.map((media) => photoButton(media)).join('')}
           </div>
           ${entry.videos.length ? `
             <div class="video-gallery">
-              ${entry.videos.map((video, index) => `
+              ${entry.videos.map((video) => `
                 <figure class="memory-video">
                   <video controls playsinline preload="metadata" width="${video.width}" height="${video.height}" src="${escapeHtml(video.src)}"></video>
-                  <figcaption>Momento ${String(index + 1).padStart(2, '0')}</figcaption>
+                  ${video.label ? `<figcaption>${escapeHtml(video.label)}</figcaption>` : ''}
                 </figure>`).join('')}
             </div>` : ''}
         </div>

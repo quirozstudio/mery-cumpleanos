@@ -141,7 +141,7 @@ window.MERY_CONTENT = {
       id: 'maider',
       name: 'Maider',
       sourceBasis: 'Agrupación confirmada por la cuadrilla',
-      note: 'Un recuerdo y unas palabras solo para ti.',
+      note: '',
       dedication: {
         type: 'personal',
         greeting: '',
@@ -156,7 +156,7 @@ window.MERY_CONTENT = {
       id: 'alba',
       name: 'Alba',
       sourceBasis: 'Agrupación provisional por carpeta',
-      note: 'Un capítulo lleno de fotos, palabras y cariño.',
+      note: 'Viajes, risas y aventuras que todavía nos hacen sonreír.',
       dedication: {
         type: 'personal',
         greeting: 'Mery ❤️',
@@ -176,15 +176,15 @@ window.MERY_CONTENT = {
         { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida por Alba', width: 2048, height: 1536 }
       ],
       videos: [
-        { src: './media/alba/videoalba.mp4', label: 'Vídeo recibido · 6 s', width: 1024, height: 576 },
-        { src: './media/alba/videoalba2.mp4', label: 'Vídeo recibido · 8 s', width: 576, height: 1024 }
+        { src: './media/alba/videoalba.mp4', label: 'Una noche para recordar', width: 1024, height: 576 },
+        { src: './media/alba/videoalba2.mp4', label: 'Otra de vuestras locuras', width: 576, height: 1024 }
       ]
     },
     {
       id: 'idoia',
       name: 'Idoia',
       sourceBasis: 'Agrupación provisional por carpeta',
-      note: 'Un capítulo lleno de fotos, palabras y cariño.',
+      note: 'Más de doce años compartiendo locuras.',
       dedication: {
         type: 'personal',
         greeting: 'Mery',
@@ -216,10 +216,10 @@ window.MERY_CONTENT = {
         { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 899 }
       ],
       videos: [
-        { src: './media/idoia/v1.mp4', label: 'Vídeo recibido · 4 s', width: 1024, height: 576 },
-        { src: './media/idoia/v2.mp4', label: 'Vídeo recibido · 13 s', width: 576, height: 928 },
-        { src: './media/idoia/v3.mp4', label: 'Vídeo recibido · 3 s', width: 768, height: 576 },
-        { src: './media/idoia/v4.mp4', label: 'Vídeo recibido · 9 s', width: 1024, height: 576 }
+        { src: './media/idoia/v1.mp4', label: 'Un momento juntas', width: 1024, height: 576 },
+        { src: './media/idoia/v2.mp4', label: 'Risas que hablan por sí solas', width: 576, height: 928 },
+        { src: './media/idoia/v3.mp4', label: 'Siempre juntas en el camino', width: 768, height: 576 },
+        { src: './media/idoia/v4.mp4', label: 'Un recuerdo que vuelve', width: 1024, height: 576 }
       ]
     }
   ],
