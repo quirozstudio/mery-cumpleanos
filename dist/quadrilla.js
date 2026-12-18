@@ -37,10 +37,11 @@
   ].filter(Boolean);
 
   const videoRoot = document.querySelector('#quadrilla-videos');
+  const introVideoSrc = content.site.quadrillaIntroVideo?.src;
   const videoMemories = entries.flatMap((entry) => (entry.videos || []).map((video) => ({
     ...video,
     owner: entry.name
-  })));
+  })).filter((video) => video.src !== introVideoSrc));
 
   if (videoRoot) {
     videoRoot.innerHTML = videoMemories.map((video, index) => `

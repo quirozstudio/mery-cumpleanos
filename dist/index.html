@@ -10,9 +10,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css?v=9" />
-    <script src="./content.js?v=13"></script>
-    <script defer src="./app.js?v=9"></script>
+    <link rel="stylesheet" href="./styles.css?v=10" />
+    <script src="./content.js?v=14"></script>
+    <script defer src="./app.js?v=10"></script>
   </head>
   <body>
     <a class="skip-link" href="#archivo">Saltar al archivo</a>
@@ -136,6 +136,20 @@
           <div class="friend-archives" id="friend-archives"></div>
         </section>
 
+        <section class="closing-video-section section-wrap" id="cierre-video" aria-labelledby="closing-video-title" hidden>
+          <div class="closing-video-card">
+            <div class="closing-video-copy">
+              <p class="section-kicker">Un último recuerdo</p>
+              <h2 id="closing-video-title"></h2>
+              <p id="closing-video-note"></p>
+            </div>
+            <figure>
+              <video id="closing-video" controls playsinline preload="metadata"></video>
+              <figcaption id="closing-video-caption"></figcaption>
+            </figure>
+          </div>
+        </section>
+
         <section class="closing section-wrap reveal" id="cierre" aria-labelledby="closing-title">
           <div class="closing-card">
             <p class="section-kicker">04 / Para terminar</p>
@@ -159,6 +173,27 @@
         <button class="dialog-close" type="button" aria-label="Cerrar imagen">Cerrar</button>
       </div>
       <img id="dialog-image" src="" alt="" />
+    </dialog>
+
+    <dialog class="quadrilla-intro-dialog" id="quadrilla-intro-dialog" aria-labelledby="quadrilla-intro-title" aria-describedby="quadrilla-intro-note">
+      <div class="quadrilla-intro-inner">
+        <div class="quadrilla-intro-copy">
+          <p class="section-kicker">Antes de entrar</p>
+          <h2 id="quadrilla-intro-title">Un recuerdo<br /><em>para empezar.</em></h2>
+          <p id="quadrilla-intro-note">Dale unos segundos. La cuadrilla empieza con una de esas locuras que se quedan para siempre.</p>
+          <div class="quadrilla-intro-actions">
+            <button class="primary-link quadrilla-intro-continue" id="quadrilla-intro-continue" type="button">
+              <span>Entrar en la cuadrilla</span>
+              <span class="primary-link-mark" aria-hidden="true">↗</span>
+            </button>
+            <button class="quadrilla-intro-skip" id="quadrilla-intro-skip" type="button">Saltar este recuerdo</button>
+          </div>
+        </div>
+        <figure class="quadrilla-intro-media">
+          <video id="quadrilla-intro-video" controls playsinline preload="metadata" width="576" height="1024"></video>
+          <figcaption id="quadrilla-intro-caption"></figcaption>
+        </figure>
+      </div>
     </dialog>
   </body>
 </html>

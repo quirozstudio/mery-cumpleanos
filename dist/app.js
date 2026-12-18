@@ -29,6 +29,17 @@
   const closingTitle = document.querySelector('#closing-title');
   const closingNote = document.querySelector('#closing-note');
   const closingStatus = document.querySelector('#closing-status');
+  const closingVideoSection = document.querySelector('#cierre-video');
+  const closingVideoTitle = document.querySelector('#closing-video-title');
+  const closingVideoNote = document.querySelector('#closing-video-note');
+  const closingVideo = document.querySelector('#closing-video');
+  const closingVideoCaption = document.querySelector('#closing-video-caption');
+  const quadrillaPortalLink = document.querySelector('.friends-portal-link');
+  const quadrillaIntroDialog = document.querySelector('#quadrilla-intro-dialog');
+  const quadrillaIntroVideo = document.querySelector('#quadrilla-intro-video');
+  const quadrillaIntroCaption = document.querySelector('#quadrilla-intro-caption');
+  const quadrillaIntroContinue = document.querySelector('#quadrilla-intro-continue');
+  const quadrillaIntroSkip = document.querySelector('#quadrilla-intro-skip');
 
   const escapeHtml = (value) => String(value)
     .replaceAll('&', '&amp;')
@@ -122,6 +133,47 @@
   closingTitle.textContent = content.closing.title;
   closingNote.textContent = content.closing.note;
   closingStatus.textContent = content.closing.status;
+
+  if (content.site.closingVideo?.src && closingVideoSection && closingVideo) {
+    const finalVideo = content.site.closingVideo;
+    closingVideoSection.hidden = false;
+    closingVideoTitle.textContent = finalVideo.title || 'Y todavía quedan recuerdos por vivir.';
+    closingVideoNote.textContent = finalVideo.note || '';
+    closingVideo.src = finalVideo.src;
+    closingVideo.width = finalVideo.width || 474;
+    closingVideo.height = finalVideo.height || 850;
+    closingVideo.setAttribute('aria-label', finalVideo.alt || 'Último recuerdo de Mery');
+    closingVideoCaption.textContent = finalVideo.caption || '';
+  }
+
+  const openQuadrilla = () => {
+    const introVideo = content.site.quadrillaIntroVideo;
+    if (!introVideo || !quadrillaIntroDialog || !quadrillaIntroVideo) {
+      window.location.assign(quadrillaPortalLink.href);
+      return;
+    }
+    quadrillaIntroVideo.src = introVideo.src;
+    quadrillaIntroVideo.alt = introVideo.alt;
+    quadrillaIntroVideo.setAttribute('aria-label', introVideo.alt);
+    quadrillaIntroCaption.textContent = `${introVideo.owner} · ${introVideo.label}`;
+    quadrillaIntroDialog.showModal();
+    quadrillaIntroVideo.play().catch(() => {});
+  };
+
+  const enterQuadrilla = () => {
+    quadrillaIntroVideo?.pause();
+    quadrillaIntroDialog?.close();
+    window.location.assign(quadrillaPortalLink.href);
+  };
+
+  quadrillaPortalLink?.addEventListener('click', (event) => {
+    if (!content.site.quadrillaIntroVideo || !quadrillaIntroDialog) return;
+    event.preventDefault();
+    openQuadrilla();
+  });
+  quadrillaIntroContinue?.addEventListener('click', enterQuadrilla);
+  quadrillaIntroSkip?.addEventListener('click', enterQuadrilla);
+  quadrillaIntroDialog?.addEventListener('close', () => quadrillaIntroVideo?.pause());
 
   if (window.location.hash) {
     window.requestAnimationFrame(() => {

@@ -22,6 +22,15 @@ window.MERY_CONTENT = {
       label: 'Mery, siempre ella',
       caption: 'La historia empieza aquí.'
     },
+    quadrillaIntroVideo: {
+      src: './media/alba/videoalba2.mp4',
+      alt: 'Recuerdo compartido por Alba para entrar en la cuadrilla',
+      label: 'Otra de vuestras locuras',
+      owner: 'Alba',
+      width: 576,
+      height: 1024
+    },
+    closingVideo: null,
     cover: {
       src: './media/mery-qr-final.webp',
       alt: 'Lámina de bienvenida preparada para Mery',

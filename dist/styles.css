@@ -527,6 +527,43 @@ h2 em {
   color: var(--rose);
 }
 
+.quadrilla-intro-dialog {
+  width: min(100vw, 100rem);
+  max-width: none;
+  height: min(100svh, 62rem);
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  color: var(--ivory);
+  background:
+    linear-gradient(120deg, rgba(55, 27, 38, 0.96), rgba(84, 45, 59, 0.82)),
+    url('./media/nature-sunset.webp') center / cover no-repeat;
+  border: 0;
+}
+.quadrilla-intro-dialog::backdrop { background: rgba(55, 27, 38, 0.9); }
+.quadrilla-intro-inner { display: grid; grid-template-columns: minmax(0, 0.78fr) minmax(15rem, 0.5fr); align-items: center; gap: clamp(2rem, 8vw, 8rem); width: min(calc(100% - 3rem), var(--max-width)); height: 100%; margin-inline: auto; padding: clamp(2rem, 6vw, 5rem) 0; }
+.quadrilla-intro-copy { max-width: 39rem; }
+.quadrilla-intro-copy .section-kicker { color: var(--champagne); }
+.quadrilla-intro-copy h2 { margin-bottom: 1.5rem; color: var(--ivory); font-size: clamp(4rem, 8vw, 8rem); }
+.quadrilla-intro-copy h2 em { color: var(--champagne); }
+.quadrilla-intro-copy > p:not(.section-kicker) { max-width: 26rem; color: rgba(255, 249, 245, 0.78); }
+.quadrilla-intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-top: 2rem; }
+.quadrilla-intro-continue { padding: 0; color: var(--champagne); background: transparent; border: 0; cursor: pointer; }
+.quadrilla-intro-continue .primary-link-mark { display: grid; place-items: center; }
+.quadrilla-intro-skip { padding: 0.7rem 0; color: rgba(255, 249, 245, 0.72); background: transparent; border: 0; border-bottom: 1px solid rgba(255, 249, 245, 0.35); cursor: pointer; font-size: 0.78rem; }
+.quadrilla-intro-media { justify-self: end; width: min(100%, 22rem); margin: 0; }
+.quadrilla-intro-media video { display: block; width: 100%; height: min(74svh, 42rem); background: #422638; border: 0.65rem solid var(--ivory); box-shadow: 1.25rem 1.5rem 3rem rgba(20, 10, 15, 0.32); object-fit: cover; }
+.quadrilla-intro-media figcaption { margin-top: 1rem; color: var(--champagne); font-family: var(--hand); font-size: 1.5rem; text-align: right; transform: rotate(-2deg); }
+
+.closing-video-section[hidden] { display: none; }
+.closing-video-card { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(14rem, 0.45fr); gap: clamp(2rem, 7vw, 7rem); align-items: center; padding: clamp(2rem, 6vw, 5rem); color: var(--ivory); background: linear-gradient(120deg, rgba(55, 27, 38, 0.96), rgba(84, 45, 59, 0.82)), url('./media/nature-sunset.webp') center / cover no-repeat; }
+.closing-video-copy h2 { max-width: 10ch; color: var(--ivory); }
+.closing-video-copy h2 em { color: var(--champagne); }
+.closing-video-copy > p:not(.section-kicker) { max-width: 25rem; color: rgba(255, 249, 245, 0.78); }
+.closing-video-card figure { margin: 0; }
+.closing-video-card video { display: block; width: 100%; max-height: 34rem; background: #422638; object-fit: cover; }
+.closing-video-card figcaption { padding-top: 0.7rem; color: var(--champagne); font-family: var(--hand); font-size: 1.4rem; text-align: right; }
+
 .handwritten {
   font-family: var(--hand);
   font-size: 1.3rem;
@@ -1234,6 +1271,18 @@ h2 em {
   .friend-photo-grid .media-button:nth-child(2) { grid-column: span 1; margin-top: 0; }
   .friend-photo-grid .media-button:nth-child(3n) { margin-top: 1rem; }
   .video-strip { grid-template-columns: 1fr; }
+
+  .quadrilla-intro-dialog { width: 100vw; height: 100svh; }
+  .quadrilla-intro-inner { display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 2rem; width: min(calc(100% - 2rem), var(--max-width)); padding: 2rem 0; }
+  .quadrilla-intro-copy h2 { margin-bottom: 1rem; font-size: clamp(3.8rem, 17vw, 6rem); }
+  .quadrilla-intro-copy > p:not(.section-kicker) { margin-bottom: 0; }
+  .quadrilla-intro-actions { margin-top: 1.3rem; }
+  .quadrilla-intro-media { align-self: center; width: min(54vw, 15rem); }
+  .quadrilla-intro-media video { height: min(47svh, 30rem); border-width: 0.45rem; }
+  .quadrilla-intro-media figcaption { margin-top: 0.55rem; font-size: 1.25rem; }
+  .closing-video-card { display: block; padding: 2rem 1.2rem; }
+  .closing-video-copy h2 { margin-top: 2rem; }
+  .closing-video-card figure { margin-top: 2rem; }
 
   .closing-card { min-height: 24rem; padding: 4rem 1.5rem; }
   .closing-card .section-kicker { top: 1.5rem; left: 1.5rem; }
