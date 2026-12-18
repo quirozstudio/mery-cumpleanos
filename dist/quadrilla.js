@@ -36,6 +36,26 @@
     friendArchives.find((archive) => archive.id === 'idoia')
   ].filter(Boolean);
 
+  const videoRoot = document.querySelector('#quadrilla-videos');
+  const videoMemories = entries.flatMap((entry) => (entry.videos || []).map((video) => ({
+    ...video,
+    owner: entry.name
+  })));
+
+  if (videoRoot) {
+    videoRoot.innerHTML = videoMemories.map((video, index) => `
+      <figure class="memory-film${index === 0 ? ' memory-film-featured' : ''}">
+        <div class="memory-film-frame">
+          <video controls playsinline preload="metadata" width="${video.width}" height="${video.height}" src="${escapeHtml(video.src)}" aria-label="Vídeo de ${escapeHtml(video.owner)}${video.label ? `: ${escapeHtml(video.label)}` : ''}"></video>
+          <span class="memory-film-play" aria-hidden="true">Play</span>
+        </div>
+        <figcaption>
+          <span class="memory-film-owner">${escapeHtml(video.owner)}</span>
+          ${video.label ? `<span class="memory-film-label">${escapeHtml(video.label)}</span>` : ''}
+        </figcaption>
+      </figure>`).join('');
+  }
+
   archiveRoot.innerHTML = entries.map((entry) => `
     <article class="quadrilla-entry reveal" data-person="${escapeHtml(entry.id)}">
       <header class="entry-heading">
@@ -52,14 +72,6 @@
           <div class="memory-gallery">
             ${entry.photos.map((media) => photoButton(media)).join('')}
           </div>
-          ${entry.videos.length ? `
-            <div class="video-gallery">
-              ${entry.videos.map((video) => `
-                <figure class="memory-video">
-                  <video controls playsinline preload="metadata" width="${video.width}" height="${video.height}" src="${escapeHtml(video.src)}"></video>
-                  ${video.label ? `<figcaption>${escapeHtml(video.label)}</figcaption>` : ''}
-                </figure>`).join('')}
-            </div>` : ''}
         </div>
       </div>
     </article>`).join('');
