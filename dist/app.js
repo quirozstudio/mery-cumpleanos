@@ -38,6 +38,14 @@
       <img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />
     </button>`;
 
+  const memoryMedia = (media) => media.type === 'video' ? `
+    <div class="memory-video">
+      <video controls preload="metadata" playsinline width="${media.width}" height="${media.height}" aria-label="${escapeHtml(media.alt)}">
+        <source src="${escapeHtml(media.src)}" type="video/mp4" />
+        Tu navegador no puede reproducir este vídeo.
+      </video>
+    </div>` : imageButton(media);
+
   const personMedia = (person) => person.media || person.photos || [];
 
   const personStatusLabel = (person) => person.dedication
@@ -80,7 +88,7 @@
 
   collectiveGrid.innerHTML = content.collectiveArchive.map((media, index) => `
     <figure class="memory-card reveal ${index === 0 ? 'is-visible' : ''}">
-      ${imageButton(media)}
+      ${memoryMedia(media)}
       <figcaption><span>${escapeHtml(media.label)}</span><span>${String(index + 1).padStart(2, '0')}</span></figcaption>
     </figure>`).join('');
 

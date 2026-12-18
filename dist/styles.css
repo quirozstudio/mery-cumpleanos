@@ -626,6 +626,20 @@ h2 em {
   transform: scale(1.025);
 }
 
+.memory-video {
+  overflow: hidden;
+  background: #422638;
+}
+
+.memory-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 31rem;
+  background: #422638;
+  object-fit: contain;
+}
+
 .memory-card figcaption {
   display: flex;
   justify-content: space-between;

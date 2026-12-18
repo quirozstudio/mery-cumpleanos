@@ -135,7 +135,11 @@ window.MERY_CONTENT = {
     { src: './media/alba/alba2.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 2048, height: 1536 },
     { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 720, height: 540 },
     { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 2048, height: 1536 },
-    { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 899 }
+    { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 899 },
+    { src: './media/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Todos juntos', width: 1600, height: 1200 },
+    { src: './media/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'Un momento compartido', width: 2048, height: 1153 },
+    { type: 'video', src: './media/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 },
+    { type: 'video', src: './media/videomerybailando.mp4', alt: 'Vídeo de Mery bailando', label: 'Vídeo · Mery bailando', width: 464, height: 832 }
   ],
   friendArchives: [
     {
