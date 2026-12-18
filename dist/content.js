@@ -3,7 +3,7 @@ window.MERY_CONTENT = {
     title: 'Para ti, Mery',
     intro: 'Un pequeño rincón hecho para recordarte cuánto te queremos.',
     cover: {
-      src: './media/mery-qr-final.png',
+      src: './media/mery-qr-final.webp',
       alt: 'Lámina de bienvenida preparada para Mery',
       label: 'La invitación'
     }
@@ -28,7 +28,7 @@ window.MERY_CONTENT = {
         closing: '',
         signature: 'Cristina'
       },
-      media: [{ type: 'image', src: './media/CRISTINA.png', alt: 'Fotografía asociada a Cristina', width: 1473, height: 1194 }]
+      media: [{ type: 'image', src: './media/CRISTINA.webp', alt: 'Fotografía asociada a Cristina', width: 1473, height: 1194 }]
     },
     {
       id: 'maider',
@@ -50,7 +50,7 @@ window.MERY_CONTENT = {
         closing: 'Te quiero 🧡🌺',
         signature: 'Maider'
       },
-      media: [{ type: 'image', src: './media/maider.png', alt: 'Fotografía asociada a Maider', width: 2048, height: 1536 }]
+      media: [{ type: 'image', src: './media/maider.webp', alt: 'Fotografía asociada a Maider', width: 2048, height: 1536 }]
     },
     {
       id: 'xabi',
@@ -58,7 +58,7 @@ window.MERY_CONTENT = {
       sourceBasis: 'Identificación provisional por nombre de archivo',
       status: 'Aquí guardaremos sus palabras',
       variant: 'landscape',
-      media: [{ type: 'image', src: './media/xabi.png', alt: 'Fotografía asociada a Xabi', width: 2048, height: 1536 }]
+      media: [{ type: 'image', src: './media/xabi.webp', alt: 'Fotografía asociada a Xabi', width: 2048, height: 1536 }]
     },
     {
       id: 'lola',

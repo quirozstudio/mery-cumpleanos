@@ -33,6 +33,7 @@ La URL local solo funciona mientras el servidor esté activo en este equipo.
 - `dist/cuadrilla.html`: página especial de la cuadrilla de Alba, Maider e Idoia.
 - `dist/quadrilla.js` y `dist/quadrilla.css`: composición narrativa y sistema visual de esa página, reutilizando la fuente central.
 - `dist/media/`: copia de publicación de los recursos multimedia; los originales se conservan en `img/`.
+- Las imágenes optimizadas de publicación usan WebP cuando mejora la carga; los originales se conservan como respaldo.
 - `AUDIT.md`: inventario, criterios de identificación, hallazgos y decisiones de esta fase.
 - `img/`: recursos recibidos, conservados en su ubicación original.
 

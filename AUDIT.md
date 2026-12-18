@@ -105,6 +105,7 @@ La dedicatoria firmada por Idoia ya se ha incorporado a la experiencia como cont
 - Para GitHub Pages se replica el material necesario en `dist/media/`, porque el workflow publica únicamente `dist`; la carpeta `img/` original se conserva como fuente de trabajo.
 - Se incorpora Patri como registro individual confirmado por el mensaje recibido y la carpeta `img/patri/`. El archivo contiene 6 fotografías; no se asigna a la cuadrilla de Alba, Maider e Idoia porque esa relación no ha sido indicada.
 - La navegación de dedicatorias se reorganiza en capítulos individuales mediante la plantilla reutilizable `dist/persona.html?id=...`. El índice principal conserva solo las entradas y cada capítulo reúne su dedicatoria, fotografías y vídeos sin duplicar la arquitectura.
+- Se optimizan las copias de publicación de las imágenes más pesadas: las tres fotografías PNG pasan a WebP y la portada con QR usa una copia WebP sin pérdida; el fondo playero se reduce de 2,3 MB a una copia WebP de aproximadamente 105 KB. Los originales PNG y el fondo original se conservan.
 
 ## Estructura implementada
 
