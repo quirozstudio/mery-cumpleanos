@@ -6,6 +6,15 @@
   }
 
   const content = window.MERY_CONTENT;
+  const introGate = document.querySelector('#intro-gate');
+  const introGateKicker = document.querySelector('#intro-gate-kicker');
+  const introGateTitle = document.querySelector('#intro-gate-title');
+  const introGateLead = document.querySelector('#intro-gate-lead');
+  const introGateLove = document.querySelector('#intro-gate-love');
+  const introGateCta = document.querySelector('#intro-gate-cta');
+  const introGateImage = document.querySelector('#intro-gate-image');
+  const introGateCaption = document.querySelector('#intro-gate-caption');
+  const introGateEnter = document.querySelector('#intro-gate-enter');
   const heroIntro = document.querySelector('#hero-intro');
   const heroLove = document.querySelector('#hero-love');
   const heroCover = document.querySelector('#hero-cover');
@@ -53,6 +62,15 @@
         <strong>${escapeHtml(dedication.signature)}</strong>
       </p>
     </section>` : '';
+
+  introGateKicker.textContent = content.site.entry.kicker;
+  introGateTitle.textContent = content.site.entry.title;
+  introGateLead.textContent = content.site.entry.lead;
+  introGateLove.textContent = content.site.entry.love;
+  introGateCta.textContent = content.site.entry.cta;
+  introGateImage.src = content.site.cover.src;
+  introGateImage.alt = content.site.cover.alt;
+  introGateCaption.textContent = content.site.entry.caption;
 
   heroIntro.textContent = content.site.intro;
   heroLove.textContent = content.site.love;
@@ -107,6 +125,15 @@
     nav.classList.remove('is-open');
     navToggle.setAttribute('aria-expanded', 'false');
   }));
+
+  document.body.classList.add('intro-is-open');
+  introGateEnter.addEventListener('click', () => {
+    introGate.classList.add('is-dismissed');
+    introGate.setAttribute('aria-hidden', 'true');
+    introGateEnter.disabled = true;
+    document.body.classList.remove('intro-is-open');
+    window.setTimeout(() => document.querySelector('#inicio')?.focus(), 700);
+  });
 
   const dialog = document.querySelector('#media-dialog');
   const dialogImage = document.querySelector('#dialog-image');

@@ -3,6 +3,14 @@ window.MERY_CONTENT = {
     title: 'Para ti, Mery',
     intro: 'Hoy celebramos tu cumpleaños, pero también la suerte de tenerte cerca.',
     love: 'Esto es para ti, de todos nosotros. Te queremos.',
+    entry: {
+      kicker: 'Una sorpresa para ti',
+      title: 'Para ti, Mery.',
+      lead: 'Hoy celebramos tu cumpleaños, pero también la suerte de tenerte cerca.',
+      love: 'Esto es para ti, de todos nosotros. Te queremos.',
+      cta: 'Entrar a la experiencia',
+      caption: 'Un detalle hecho por todos nosotros.'
+    },
     cover: {
       src: './media/mery-qr-final.webp',
       alt: 'Lámina de bienvenida preparada para Mery',
