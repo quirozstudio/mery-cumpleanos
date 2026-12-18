@@ -11,6 +11,16 @@ window.MERY_CONTENT = {
       cta: 'Entrar a la experiencia',
       caption: 'Un detalle hecho por todos nosotros.'
     },
+    home: {
+      kicker: 'Un álbum hecho con cariño',
+      lead: 'Hay personas que hacen más bonito el camino. Y tú eres una de ellas.',
+      note: 'Aquí empieza todo lo que queremos decirte.',
+      cta: 'Ver nuestros recuerdos',
+      image: './media/grupo2.jpeg',
+      alt: 'Mery junto a sus compañeros',
+      label: 'Un recuerdo compartido',
+      caption: 'La historia empieza aquí.'
+    },
     cover: {
       src: './media/mery-qr-final.webp',
       alt: 'Lámina de bienvenida preparada para Mery',

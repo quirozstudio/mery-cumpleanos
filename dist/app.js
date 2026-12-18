@@ -15,10 +15,13 @@
   const introGateImage = document.querySelector('#intro-gate-image');
   const introGateCaption = document.querySelector('#intro-gate-caption');
   const introGateEnter = document.querySelector('#intro-gate-enter');
+  const heroEyebrow = document.querySelector('#hero-eyebrow');
   const heroIntro = document.querySelector('#hero-intro');
   const heroLove = document.querySelector('#hero-love');
+  const heroCta = document.querySelector('#hero-cta');
   const heroCover = document.querySelector('#hero-cover');
   const heroCoverLabel = document.querySelector('#hero-cover-label');
+  const heroCaption = document.querySelector('#hero-caption');
   const collectiveGrid = document.querySelector('#collective-grid');
   const peopleList = document.querySelector('#people-list');
   const friendArchives = document.querySelector('#friend-archives');
@@ -80,11 +83,14 @@
   introGateImage.alt = content.site.cover.alt;
   introGateCaption.textContent = content.site.entry.caption;
 
-  heroIntro.textContent = content.site.intro;
-  heroLove.textContent = content.site.love;
-  heroCover.src = content.site.cover.src;
-  heroCover.alt = content.site.cover.alt;
-  heroCoverLabel.textContent = content.site.cover.label;
+  heroEyebrow.textContent = content.site.home.kicker;
+  heroIntro.textContent = content.site.home.lead;
+  heroLove.textContent = content.site.home.note;
+  heroCta.textContent = content.site.home.cta;
+  heroCover.src = content.site.home.image;
+  heroCover.alt = content.site.home.alt;
+  heroCoverLabel.textContent = content.site.home.label;
+  heroCaption.textContent = content.site.home.caption;
 
   collectiveGrid.innerHTML = content.collectiveArchive.map((media, index) => `
     <figure class="memory-card reveal ${index === 0 ? 'is-visible' : ''}">
