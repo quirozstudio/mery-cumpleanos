@@ -40,10 +40,14 @@
 
   const videoRoot = document.querySelector('#quadrilla-videos');
   const introVideoSrc = content.site.quadrillaIntroVideo?.src;
-  const videoMemories = entries.flatMap((entry) => (entry.videos || []).map((video) => ({
+  const collectiveVideos = (content.site.quadrillaVideos || []).map((video) => ({
+    ...video,
+    owner: video.owner || 'La cuadrilla'
+  }));
+  const videoMemories = [...collectiveVideos, ...entries.flatMap((entry) => (entry.videos || []).map((video) => ({
     ...video,
     owner: entry.name
-  })).filter((video) => video.src !== introVideoSrc));
+  })))].filter((video) => video.src !== introVideoSrc);
 
   if (videoRoot) {
     videoRoot.innerHTML = videoMemories.map((video, index) => `

@@ -39,6 +39,10 @@ window.MERY_CONTENT = {
       width: 1024,
       height: 576
     },
+    quadrillaVideos: [
+      { src: './media/amigasmery.mp4', alt: 'Vídeo compartido de Mery con sus amigas', label: 'Un momento compartido', owner: 'La cuadrilla', width: 576, height: 1024 },
+      { src: './media/cuadrillamery.mp4', alt: 'Vídeo de Mery junto a su cuadrilla', label: 'Recuerdo de la cuadrilla', owner: 'La cuadrilla', width: 576, height: 1024 }
+    ],
     cover: {
       src: './media/mery-qr-final.webp',
       alt: 'Lámina de bienvenida preparada para Mery',
@@ -151,7 +155,8 @@ window.MERY_CONTENT = {
     { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 899 },
     { src: './media/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Todos juntos', width: 1600, height: 1200 },
     { src: './media/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'Un momento compartido', width: 2048, height: 1153 },
-    { type: 'video', src: './media/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 }
+    { type: 'video', src: './media/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 },
+    { type: 'video', src: './media/momentograciosomery.mp4', alt: 'Vídeo de Mery en un momento divertido', label: 'Un momento para sonreír', width: 576, height: 768 }
   ],
   friendArchives: [
     {
