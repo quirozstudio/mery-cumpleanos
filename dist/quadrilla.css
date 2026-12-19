@@ -248,3 +248,74 @@ h1 em, h2 em { color: var(--terracotta); font-style: normal; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
   .reveal, .reveal-on-load { opacity: 1; transform: none; }
 }
+
+/* App shell alignment */
+body {
+  overflow-x: hidden;
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+.quadrilla-shell { padding-bottom: 1rem; }
+.quadrilla-header {
+  position: sticky;
+  top: 0;
+  z-index: 18;
+  width: min(calc(100% - 2rem), var(--max-width));
+  margin-inline: auto;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 250, 244, 0.76);
+  border: 1px solid rgba(147, 84, 108, 0.14);
+  border-top: 0;
+  border-radius: 0 0 1.25rem 1.25rem;
+  box-shadow: 0 0.8rem 2rem rgba(92, 48, 65, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.quadrilla-hero {
+  width: min(calc(100% - 2rem), var(--max-width));
+  min-height: min(680px, calc(100svh - 5rem));
+  padding: clamp(2.5rem, 6vw, 5rem) 0;
+  border-radius: 0 0 1.5rem 1.5rem;
+}
+.quadrilla-hero h1 { font-size: clamp(4.5rem, 9vw, 8rem); }
+.quadrilla-hero-photo { filter: drop-shadow(0 1.4rem 1.7rem rgba(75, 38, 51, 0.18)); }
+.quadrilla-hero-photo img { border-radius: 1.5rem; }
+.video-chapter { margin-inline: auto; width: min(calc(100% - 2rem), var(--max-width)); border-radius: 1.5rem; box-shadow: 0 1.2rem 2.4rem rgba(92, 48, 65, 0.11); }
+.quadrilla-entry { padding: clamp(1.2rem, 3vw, 2rem); background: rgba(255, 250, 244, 0.44); border-radius: 1.25rem; }
+.dedication-card { border-radius: 1.15rem; }
+
+.bottom-nav {
+  position: fixed;
+  z-index: 24;
+  right: max(0.65rem, env(safe-area-inset-right));
+  bottom: calc(0.65rem + env(safe-area-inset-bottom));
+  left: max(0.65rem, env(safe-area-inset-left));
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  width: min(calc(100% - 1.3rem), 32rem);
+  margin-inline: auto;
+  padding: 0.42rem;
+  color: var(--shell);
+  background: rgba(83, 42, 59, 0.94);
+  border: 1px solid rgba(255, 250, 244, 0.22);
+  border-radius: 1.35rem;
+  box-shadow: 0 1rem 2.5rem rgba(62, 45, 54, 0.28);
+  backdrop-filter: blur(18px);
+}
+.bottom-nav a { display: grid; min-height: 3.75rem; place-items: center; align-content: center; gap: 0.2rem; padding: 0.35rem 0.15rem; color: rgba(255, 250, 244, 0.72); border-radius: 1rem; font-size: 0.58rem; font-weight: 700; text-align: center; text-decoration: none; }
+.bottom-nav a[aria-current='page'],
+.bottom-nav a:hover,
+.bottom-nav a:focus-visible { color: var(--shell); background: rgba(230, 190, 201, 0.25); }
+.bottom-nav svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
+
+@media (max-width: 800px) {
+  .quadrilla-header { width: calc(100% - 1.25rem); }
+  .quadrilla-hero { width: min(calc(100% - 1.3rem), var(--max-width)); padding-top: 2.5rem; }
+  .quadrilla-hero h1 { font-size: clamp(4rem, 18vw, 6.4rem); }
+  .video-chapter { width: min(calc(100% - 1.3rem), var(--max-width)); }
+  .quadrilla-entry { padding-inline: 0.8rem; }
+}
+
+@media (min-width: 801px) {
+  .bottom-nav { right: 2rem; left: auto; width: min(32rem, calc(100% - 4rem)); }
+}

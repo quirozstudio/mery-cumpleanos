@@ -67,6 +67,12 @@
     ? 'Una dedicatoria para ti'
     : 'Aquí guardaremos sus palabras';
 
+  const personExcerpt = (person) => {
+    const source = person.dedication?.greeting || person.dedication?.paragraphs?.[0] || '';
+    if (!source) return '';
+    return source.length > 118 ? `${source.slice(0, 115).trimEnd()}…` : source;
+  };
+
   const personPreview = (person) => {
     const media = personMedia(person);
     if (!media.length) return '<span class="person-media-placeholder" role="status">Fotografía pendiente</span>';
@@ -119,6 +125,7 @@
       <span class="person-media">
         ${personPreview(person)}
         <span class="person-status">${escapeHtml(personStatusLabel(person))}</span>
+        ${personExcerpt(person) ? `<span class="person-excerpt">${escapeHtml(personExcerpt(person))}</span>` : ''}
       </span>
       <span class="person-open">Abrir carta <span aria-hidden="true">↗</span></span>
     </a>`).join('');

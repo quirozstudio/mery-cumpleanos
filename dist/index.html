@@ -10,9 +10,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css?v=15" />
+    <link rel="stylesheet" href="./styles.css?v=16" />
     <script src="./content.js?v=21"></script>
-    <script defer src="./app.js?v=10"></script>
+    <script defer src="./nav.js?v=1"></script>
+    <script defer src="./app.js?v=11"></script>
   </head>
   <body>
     <a class="skip-link" href="#archivo">Saltar al archivo</a>
@@ -87,6 +88,29 @@
             <span class="handwritten">un álbum para volver siempre</span>
             <span class="note-line"></span>
           </div>
+        </section>
+
+        <section class="home-shortcuts section-wrap" aria-label="Accesos principales">
+          <a class="home-shortcut home-shortcut--memories" href="#archivo" data-nav-target="memories">
+            <span class="home-shortcut-icon" aria-hidden="true">✦</span>
+            <span class="home-shortcut-label">Nuestros recuerdos</span>
+            <span class="home-shortcut-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="home-shortcut home-shortcut--letters" href="#dedicatorias" data-nav-target="dedications">
+            <span class="home-shortcut-icon" aria-hidden="true">♡</span>
+            <span class="home-shortcut-label">Dedicatorias</span>
+            <span class="home-shortcut-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="home-shortcut home-shortcut--quadrilla" href="#amigas" data-nav-target="quadrilla">
+            <span class="home-shortcut-icon" aria-hidden="true">♧</span>
+            <span class="home-shortcut-label">Tu cuadrilla</span>
+            <span class="home-shortcut-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="home-shortcut home-shortcut--gift" href="#cierre" data-nav-target="gift">
+            <span class="home-shortcut-icon" aria-hidden="true">✧</span>
+            <span class="home-shortcut-label">Un regalo para ti</span>
+            <span class="home-shortcut-arrow" aria-hidden="true">↗</span>
+          </a>
         </section>
 
         <section class="manifesto section-wrap reveal" aria-labelledby="manifesto-title">
@@ -171,6 +195,29 @@
         <span>Hecho para ti, Mery</span>
       </footer>
     </div>
+
+    <nav class="bottom-nav" data-bottom-nav aria-label="Navegación principal">
+      <a href="#inicio" data-nav="home" aria-label="Inicio">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z" /></svg>
+        <span>Inicio</span>
+      </a>
+      <a href="#archivo" data-nav="memories" aria-label="Recuerdos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="8" cy="9" r="1.5" /><path d="m4 17 5-5 3 3 2-2 6 5" /></svg>
+        <span>Recuerdos</span>
+      </a>
+      <a href="#dedicatorias" data-nav="dedications" aria-label="Dedicatorias">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.6c0 5.2-8.8 10-8.8 10s-8.8-4.8-8.8-10A4.4 4.4 0 0 1 12 6.2a4.4 4.4 0 0 1 8.8 2.4Z" /></svg>
+        <span>Dedicatorias</span>
+      </a>
+      <a href="./cuadrilla.html" data-nav="quadrilla" aria-label="Cuadrilla">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3" /><circle cx="17" cy="10" r="2.5" /><path d="M3 20c0-3.5 2.4-6 6-6s6 2.5 6 6M15 15c3.4-.2 5.7 1.6 6 5" /></svg>
+        <span>Cuadrilla</span>
+      </a>
+      <a href="#cierre" data-nav="gift" aria-label="Regalo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v11H3zM2 7h20v3H2zM12 7v14M12 7H8.5a2.5 2.5 0 1 1 2.2-3.7L12 7Zm0 0h3.5a2.5 2.5 0 1 0-2.2-3.7L12 7Z" /></svg>
+        <span>Regalo</span>
+      </a>
+    </nav>
 
     <dialog class="media-dialog" id="media-dialog" aria-labelledby="media-dialog-title">
       <div class="dialog-bar">
