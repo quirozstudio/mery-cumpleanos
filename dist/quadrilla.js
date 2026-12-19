@@ -29,11 +29,12 @@
       </p>
     </section>` : '';
 
-  const friendArchives = content.friendArchives.filter((archive) => ['maider', 'alba', 'idoia'].includes(archive.id));
+  const friendArchives = content.friendArchives.filter((archive) => ['maider', 'alba', 'idoia', 'aimar'].includes(archive.id));
   const entries = [
     friendArchives.find((archive) => archive.id === 'maider'),
     friendArchives.find((archive) => archive.id === 'alba'),
-    friendArchives.find((archive) => archive.id === 'idoia')
+    friendArchives.find((archive) => archive.id === 'idoia'),
+    friendArchives.find((archive) => archive.id === 'aimar')
   ].filter(Boolean);
 
   const videoRoot = document.querySelector('#quadrilla-videos');

@@ -237,6 +237,26 @@ window.MERY_CONTENT = {
         { src: './media/idoia/v3.mp4', label: 'Siempre juntas en el camino', width: 768, height: 576 },
         { src: './media/idoia/v4.mp4', label: 'Un recuerdo que vuelve', width: 1024, height: 576 }
       ]
+    },
+    {
+      id: 'aimar',
+      name: 'Aimar',
+      sourceBasis: 'Incorporación confirmada por el usuario',
+      note: 'Gracias por hacer más bonitos los días de Mery.',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          'Gracias, Mery, por darle color a nuestros días, por sacarnos siempre una sonrisa y por hacer que hasta los momentos más cotidianos sean un poquito más especiales.',
+          'Hay personas que, sin darse cuenta, hacen más bonita la vida de quienes las rodean, y tú eres una de ellas.',
+          'Gracias por ser como eres y, sobre todo, por haber aparecido en nuestras vidas.',
+          'Ojalá la vida te regale tantas sonrisas como las que tú nos regalas a nosotros.'
+        ],
+        closing: '¡Feliz cumpleaños, Mery! ❤️',
+        signature: 'Aimar'
+      },
+      photos: [{ src: './media/aimar.jpeg', alt: 'Fotografía compartida por Aimar', width: 1200, height: 1600 }],
+      videos: []
     }
   ],
   closing: {
