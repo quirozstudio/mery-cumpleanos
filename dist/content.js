@@ -257,6 +257,26 @@ window.MERY_CONTENT = {
       },
       photos: [{ src: './media/aimar.jpeg', alt: 'Fotografía compartida por Aimar', width: 1200, height: 1600 }],
       videos: []
+    },
+    {
+      id: 'ibon',
+      name: 'Ibon',
+      sourceBasis: 'Incorporación confirmada por el usuario',
+      note: '27 besos fuertes.',
+      dedication: {
+        type: 'personal',
+        greeting: 'Maria, querida amiga.',
+        paragraphs: [
+          'Me alegra formar parte de la grandiosa celebración que se forma a tu alrededor para darle forma material a lo que simbolizas, como ves, para tantas personas.',
+          'Te he visto crecer indirectamente durante una parte de mi vida, aunque nunca he sabido realmente de ti. Sin embargo, ésta, caprichosa, decidió juntar dos caminos que parecían haberse juntado antes de lo que realmente lo hicieron. Agradezco haber podido conocer la niña que a día de hoy sigues llevando dentro, aun a tus veintipico. Me alegra ver cómo le das rienda suelta y la dejas explorar, cargada de miedos y de ganas de pasarlos por encima también.',
+          'Sin embargo, también he conocido a big mery. Caprichosa en ocasiones como la niña, jugona e inquieta por naturaleza, pero también es valiente, sensata y amorosa. La señorita indomable va siguiendo el camino que un día se imaginó en su cabeza que crearía, y aunque no sea exactamente así, lo estás dibujando bonito.',
+          'Te deseo felices 27 y también una feliz vida, compartiendo agradecido la parte que me toque. 27 besos fuertes!'
+        ],
+        closing: '',
+        signature: 'Ibon'
+      },
+      photos: [{ src: './media/ibon.jpeg', alt: 'Fotografía compartida por Ibon', width: 901, height: 1600 }],
+      videos: []
     }
   ],
   closing: {
