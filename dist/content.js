@@ -140,7 +140,7 @@ window.MERY_CONTENT = {
       },
       media: [
         { type: 'image', src: './media/patri/patri1.jpeg', alt: 'Fotografía compartida por Patri', width: 1200, height: 1599 },
-        { type: 'image', src: './media/patri/patri2.jpeg', alt: 'Fotografía compartida por Patri', width: 1600, height: 1200 },
+        { type: 'image', src: './media/portada/patri2.jpeg', alt: 'Fotografía compartida por Patri', width: 1600, height: 1200 },
         { type: 'image', src: './media/patri/patri3.jpeg', alt: 'Fotografía compartida por Patri', width: 1600, height: 1200 },
         { type: 'image', src: './media/patri/patri4.jpeg', alt: 'Fotografía compartida por Patri', width: 1200, height: 1600 },
         { type: 'image', src: './media/patri/patri5.jpeg', alt: 'Fotografía compartida por Patri', width: 1536, height: 2048 },
@@ -173,10 +173,13 @@ window.MERY_CONTENT = {
     { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 720, height: 540 },
     { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 2048, height: 1536 },
     { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 899 },
-    { src: './media/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Todos juntos', width: 1600, height: 1200 },
-    { src: './media/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'Un momento compartido', width: 2048, height: 1153 },
-    { type: 'video', src: './media/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 },
-    { type: 'video', src: './media/momentograciosomery.mp4', alt: 'Vídeo de Mery en un momento divertido', label: 'Un momento para sonreír', width: 576, height: 768 }
+    { src: './media/portada/5.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 1200 },
+    { src: './media/portada/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Todos juntos', width: 1600, height: 1200 },
+    { src: './media/portada/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'Un momento compartido', width: 2048, height: 1153 },
+    { src: './media/portada/merycalva.jpeg', alt: 'Mery en un recuerdo compartido', label: 'Siempre ella', width: 1086, height: 1448 },
+    { src: './media/portada/patri2.jpeg', alt: 'Fotografía compartida para Mery', label: 'Un recuerdo compartido', width: 1600, height: 1200 },
+    { type: 'video', src: './media/portada/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 },
+    { type: 'video', src: './media/portada/momentograciosomery.mp4', alt: 'Vídeo de Mery en un momento divertido', label: 'Un momento para sonreír', width: 576, height: 768 }
   ],
   friendArchives: [
     {
@@ -250,7 +253,7 @@ window.MERY_CONTENT = {
         { src: './media/idoia/2.jpeg', alt: 'Fotografía compartida por Idoia', width: 1199, height: 1600 },
         { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida por Idoia', width: 720, height: 540 },
         { src: './media/idoia/4.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 1200 },
-        { src: './media/idoia/5.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 1200 },
+        { src: './media/portada/5.jpeg', alt: 'Fotografía compartida por Idoia', width: 1600, height: 1200 },
         { src: './media/idoia/6.jpeg', alt: 'Fotografía compartida por Idoia', width: 1200, height: 1600 },
         { src: './media/idoia/7.jpeg', alt: 'Fotografía compartida por Idoia', width: 1200, height: 1600 },
         { src: './media/idoia/8.jpeg', alt: 'Fotografía compartida por Idoia', width: 1200, height: 1600 },
