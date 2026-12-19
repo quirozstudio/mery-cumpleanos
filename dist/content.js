@@ -169,10 +169,6 @@ window.MERY_CONTENT = {
     }
   ],
   collectiveArchive: [
-    { src: './media/alba/alba2.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 2048, height: 1536 },
-    { src: './media/idoia/3.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 720, height: 540 },
-    { src: './media/alba/WhatsApp Image 2026-12-17 at 15.51.34.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 2048, height: 1536 },
-    { src: './media/idoia/WhatsApp Image 2026-12-17 at 17.28.11.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 899 },
     { src: './media/portada/5.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 1200 },
     { src: './media/portada/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Todos juntos', width: 1600, height: 1200 },
     { src: './media/portada/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'Un momento compartido', width: 2048, height: 1153 },
