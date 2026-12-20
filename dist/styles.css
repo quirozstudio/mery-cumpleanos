@@ -1213,7 +1213,7 @@ h2 em {
   .intro-gate-portrait { position: absolute; top: 0; right: 0; width: min(38vw, 11rem); }
   .intro-gate-portrait::before { inset: 0.7rem -0.7rem -0.7rem 0.7rem; }
   .intro-gate-portrait-frame { aspect-ratio: 4 / 5; border-width: 0.4rem; }
-  .intro-gate-portrait img { transform: scale(1.55); transform-origin: 72% 54%; }
+  .intro-gate-portrait img { transform: scale(1.55); transform-origin: 0% 56%; }
   .intro-gate-caption { display: none; }
   .intro-gate-footnote { display: none; }
 
