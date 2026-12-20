@@ -348,6 +348,26 @@ window.MERY_CONTENT = {
         { type: 'image', src: './media/sarita/sarita-principal.jpeg', alt: 'Sarita junto a Mery', width: 3024, height: 4032 },
         { type: 'image', src: './media/sarita/sarita-dedicatoria.jpg', alt: 'Dedicatoria visual de Sarita para Mery', width: 853, height: 1280 }
       ]
+    },
+    {
+      id: 'nora-norita',
+      name: 'Nora Norita',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado y la dedicatoria recibida',
+      status: 'Solo sus palabras',
+      variant: 'text',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          'Meryyyy yo no soy mucho de estas cursiladas, pero quería darte las gracias por todo lo que has hecho por mi desde que entre. Tu ni lo sabias, pero cuando yo sentia que no encajaba, tu solo depositabas confianza en mi, y a día de hoy eso no ha cambiado. Nunca has dudado en incluirme o animarme a hacer cosas con vosotros, asi nos va, que no tenemos mas que historietas ridículas, pero con las que nos hemos reído mucho.',
+          'Solo espero que sigamos con las noches de bingo, los vinitos o cubatas, las partidas al futbolin, los sustos cabrona, los cotilleos y confesiones, pero sobre todo con las risas muchos años mas.',
+          'Cada vez que pienso en ti solo me sale reírme porque no puedes ser mas cuadro, estas como una puta cabra, y te la sopla todo, pero eres una curranta y por tus cojones consigues lo que quieres.',
+          'Eres increíble mery de verdad.'
+        ],
+        closing: 'Te quiero',
+        signature: 'Nora Norita'
+      },
+      media: []
     }
   ],
   collectiveArchive: [
