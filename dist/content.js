@@ -174,7 +174,6 @@ window.MERY_CONTENT = {
       name: 'Irune',
       sourceBasis: 'Identificación confirmada por la carpeta y la dedicatoria proporcionada',
       note: 'En estas fotografías, la persona que acompaña a Mery es Irune.',
-      includeHeroInGallery: true,
       status: 'Una dedicatoria para ti',
       variant: 'portrait',
       dedication: {
