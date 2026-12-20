@@ -265,6 +265,24 @@ window.MERY_CONTENT = {
         signature: 'Laura Muñoz'
       },
       media: []
+    },
+    {
+      id: 'tati',
+      name: 'Tati',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado y la dedicatoria recibida',
+      status: 'Solo sus palabras',
+      variant: 'text',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          'Eres un salvavidas en mas de un sentido, estamos muy agradecidos de que seas nuestra compañera de trabajo.',
+          'Tu ayuda y disposición son extraordinarios. Mil gracias por tanto'
+        ],
+        closing: '',
+        signature: 'Tati'
+      },
+      media: []
     }
   ],
   collectiveArchive: [
