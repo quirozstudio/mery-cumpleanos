@@ -63,7 +63,7 @@
       </div>
       <figcaption>Un recuerdo de ${escapeHtml(personName)}.</figcaption>`;
   } else {
-    heroPhoto.innerHTML = '<div class="person-hero-placeholder">Fotografía pendiente</div>';
+    heroPhoto.innerHTML = '<div class="person-hero-placeholder">Una carta hecha de palabras</div>';
   }
 
   dedication.innerHTML = dedicationBlock(person.dedication);

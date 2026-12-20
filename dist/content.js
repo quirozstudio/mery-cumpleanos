@@ -205,6 +205,27 @@ window.MERY_CONTENT = {
         { type: 'image', src: './media/irune/irune14.webp', alt: 'Fotografía compartida por Irune', width: 1200, height: 1599 },
         { type: 'image', src: './media/irune/grupal1.webp', alt: 'Fotografía grupal compartida por Irune', width: 1200, height: 1600 }
       ]
+    },
+    {
+      id: 'maria-lara',
+      name: 'María Lara',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado y la dedicatoria recibida',
+      status: 'Solo sus palabras',
+      variant: 'text',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          '¡Muchísimas felicidades, María!',
+          'Aunque ya no compartamos el día a día en el trabajo, me quedo con un recuerdo muy bonito de todo el tiempo que hemos pasado juntas, de nuestras risas y de tantos buenos momentos.',
+          'Eres una persona muy especial, de esas que hacen que los días sean un poquito más alegres y divertidos, y que dejan huella allá donde van.',
+          'Espero que nunca pierdas esa alegría y esa forma tan tuya de ser. Te deseo no solo un cumpleaños maravilloso, sino una vida llena de felicidad, de risas y de momentos bonitos, porque te lo mereces.',
+          '¡Un beso enorme y que cumplas muchísimos más!'
+        ],
+        closing: '',
+        signature: 'María ❤️'
+      },
+      media: []
     }
   ],
   collectiveArchive: [

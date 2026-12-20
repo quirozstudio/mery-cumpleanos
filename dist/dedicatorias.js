@@ -29,7 +29,7 @@
         <a class="directory-card" href="./persona.html?id=${encodeURIComponent(person.id)}">
           <span class="directory-card-index">${String(index + 1).padStart(2, '0')}</span>
           <span class="directory-card-media">
-            ${media ? `<img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />` : '<span>Fotografía pendiente</span>'}
+            ${media ? `<img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />` : '<span>Solo sus palabras</span>'}
           </span>
           <span class="directory-card-copy">
             <strong>${escapeHtml(person.name)}</strong>

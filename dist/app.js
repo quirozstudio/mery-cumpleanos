@@ -72,7 +72,7 @@
 
   const personPreview = (person) => {
     const media = personMedia(person);
-    if (!media.length) return '<span class="person-media-placeholder" role="status">Fotografía pendiente</span>';
+    if (!media.length) return '<span class="person-media-placeholder" role="status">Solo sus palabras</span>';
     return `<span class="person-media-gallery">${media.slice(0, 3).map((item) => `
       <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.alt)}" width="${item.width}" height="${item.height}" loading="lazy" decoding="async" />`).join('')}</span>`;
   };
