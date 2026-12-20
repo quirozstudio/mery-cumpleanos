@@ -53,7 +53,7 @@
   title.innerHTML = `${escapeHtml(personName)}<br /><em>para Mery.</em>`;
   eyebrow.textContent = hasDedication ? 'Una carta para Mery' : 'Un espacio guardado para ti';
   lead.textContent = hasDedication
-    ? 'Una voz, unas fotografías y todo lo que quiso dejarte por escrito.'
+    ? (person.note || 'Una voz, unas fotografías y todo lo que quiso dejarte por escrito.')
     : 'La fotografía ya está aquí. Este rincón queda listo para guardar sus palabras.';
 
   if (media[0]) {

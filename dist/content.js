@@ -173,6 +173,7 @@ window.MERY_CONTENT = {
       id: 'irune',
       name: 'Irune',
       sourceBasis: 'Identificación confirmada por la carpeta y la dedicatoria proporcionada',
+      note: 'En estas fotografías, la persona que acompaña a Mery es Irune.',
       status: 'Una dedicatoria para ti',
       variant: 'portrait',
       dedication: {
@@ -189,8 +190,8 @@ window.MERY_CONTENT = {
         signature: 'Irune'
       },
       media: [
-        { type: 'image', src: './media/irune/irune1.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
-        { type: 'image', src: './media/irune/irune 2.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune1.webp', alt: 'Mery junto a Irune en un momento compartido', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune 2.webp', alt: 'Mery junto a Irune en un recuerdo compartido', width: 900, height: 1600 },
         { type: 'image', src: './media/irune/irune3.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
         { type: 'image', src: './media/irune/irune4.webp', alt: 'Fotografía compartida por Irune', width: 1200, height: 1600 },
         { type: 'image', src: './media/irune/irune5.webp', alt: 'Fotografía compartida por Irune', width: 1200, height: 1600 },
