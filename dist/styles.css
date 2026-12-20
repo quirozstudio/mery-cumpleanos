@@ -880,40 +880,6 @@ h2 em {
 .friends-portal-note p { margin: 2.5rem 0 0; color: var(--ivory); font-family: var(--hand); font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 0.98; transform: rotate(3deg); }
 .friends-portal-note strong { display: block; margin-top: 1.7rem; color: var(--champagne); font-family: var(--serif); font-size: 2rem; font-weight: 400; }
 
-.friend-archives { display: grid; gap: clamp(4rem, 9vw, 8rem); }
-
-.quadrilla-teaser {
-  max-width: 48rem;
-  padding-top: 2rem;
-  border-top: 1px solid rgba(255, 249, 245, 0.28);
-}
-
-.quadrilla-teaser h3 {
-  margin-bottom: 1.4rem;
-  color: var(--ivory);
-  font-family: var(--serif);
-  font-size: clamp(3rem, 6vw, 6rem);
-  font-weight: 500;
-  letter-spacing: -0.045em;
-  line-height: 0.92;
-}
-
-.quadrilla-teaser h3 em {
-  color: var(--old-rose);
-  font-style: normal;
-}
-
-.quadrilla-teaser > p:last-child {
-  max-width: 28rem;
-  margin-bottom: 0;
-  color: rgba(255, 249, 245, 0.75);
-}
-
-.friend-archive {
-  padding-top: 2rem;
-  border-top: 1px solid rgba(255, 249, 245, 0.28);
-}
-
 .friend-archive-link {
   display: block;
   color: inherit;

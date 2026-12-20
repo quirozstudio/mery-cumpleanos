@@ -24,7 +24,6 @@
   const heroCaption = document.querySelector('#hero-caption');
   const collectiveGrid = document.querySelector('#collective-grid');
   const peopleList = document.querySelector('#people-list');
-  const friendArchives = document.querySelector('#friend-archives');
   const closingTitle = document.querySelector('#closing-title');
   const closingNote = document.querySelector('#closing-note');
   const closingStatus = document.querySelector('#closing-status');
@@ -128,13 +127,6 @@
       </span>
       <span class="person-open">Abrir carta <span aria-hidden="true">↗</span></span>
     </a>`).join('');
-
-  friendArchives.innerHTML = `
-    <div class="quadrilla-teaser reveal">
-      <p class="section-kicker">Un rincón solo para vosotras</p>
-      <h3>Hay historias que merecen<br /><em>su propio lugar.</em></h3>
-      <p>Entra en la experiencia de la cuadrilla para descubrir fotografías, vídeos y palabras guardadas para Mery.</p>
-    </div>`;
 
   closingTitle.textContent = content.closing.title;
   closingNote.textContent = content.closing.note;
