@@ -46,8 +46,8 @@ window.MERY_CONTENT = {
       { src: './media/cuadrillamery.mp4', alt: 'Vídeo de Mery junto a su cuadrilla', label: 'Recuerdo de la cuadrilla', owner: 'La cuadrilla', width: 576, height: 1024 }
     ],
     cover: {
-      src: './media/mery-qr-final.webp',
-      alt: 'Lámina de bienvenida preparada para Mery',
+      src: './media/mery-intro.webp',
+      alt: 'Mery en un paisaje de naturaleza',
       label: 'Para Mery'
     }
   },
