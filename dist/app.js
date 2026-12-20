@@ -23,6 +23,7 @@
   const heroCoverLabel = document.querySelector('#hero-cover-label');
   const heroCaption = document.querySelector('#hero-caption');
   const collectiveGrid = document.querySelector('#collective-grid');
+  const soloVideoGrid = document.querySelector('#solo-video-grid');
   const peopleList = document.querySelector('#people-list');
   const closingVideoSection = document.querySelector('#cierre-video');
   const closingVideoTitle = document.querySelector('#closing-video-title');
@@ -51,7 +52,7 @@
 
   const memoryMedia = (media) => media.type === 'video' ? `
     <div class="memory-video">
-      <video controls preload="metadata" playsinline width="${media.width}" height="${media.height}" aria-label="${escapeHtml(media.alt)}">
+      <video controls preload="metadata" playsinline ${media.poster ? `poster="${escapeHtml(media.poster)}"` : ''} width="${media.width}" height="${media.height}" aria-label="${escapeHtml(media.alt)}">
         <source src="${escapeHtml(media.src)}" type="video/mp4" />
         Tu navegador no puede reproducir este vídeo.
       </video>
@@ -113,6 +114,14 @@
       ${memoryMedia(media)}
       <figcaption><span>${escapeHtml(media.label)}</span><span>${String(index + 1).padStart(2, '0')}</span></figcaption>
     </figure>`).join('');
+
+  if (soloVideoGrid) {
+    soloVideoGrid.innerHTML = (content.soloVideoArchive || []).map((media, index) => `
+      <figure class="solo-video-card reveal ${index === 0 ? 'is-visible' : ''}">
+        ${memoryMedia(media)}
+        <figcaption><span>${escapeHtml(media.label)}</span><span>${String(index + 1).padStart(2, '0')}</span></figcaption>
+      </figure>`).join('');
+  }
 
   if (peopleList) peopleList.innerHTML = content.individualArchive.map((person, index) => `
     <a class="person-record reveal" href="./persona.html?id=${encodeURIComponent(person.id)}">

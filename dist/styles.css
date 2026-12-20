@@ -695,6 +695,35 @@ h2 em {
 
 .memory-card figcaption span:last-child { color: var(--champagne); }
 
+.solo-videos {
+  margin-top: clamp(4.5rem, 9vw, 8rem);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: rgba(255, 249, 245, 0.62);
+  border: 1px solid rgba(147, 84, 108, 0.18);
+  box-shadow: 0 1.2rem 2.5rem rgba(92, 48, 65, 0.08);
+}
+
+.solo-videos-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.solo-videos-heading .section-kicker { margin-bottom: 0.85rem; }
+.solo-videos-heading h3 { margin: 0; color: var(--burgundy); font-family: var(--serif); font-size: clamp(3rem, 6vw, 5.5rem); font-weight: 500; letter-spacing: -0.045em; line-height: 0.86; }
+.solo-videos-heading h3 em { color: var(--rose); font-family: var(--hand); font-size: 1.1em; font-style: normal; font-weight: 500; }
+.solo-videos-heading > p { max-width: 13rem; margin: 0; color: var(--ink-soft); font-family: var(--serif); font-size: 1.15rem; line-height: 1.05; }
+
+.solo-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(0.9rem, 2vw, 1.5rem); align-items: start; }
+.solo-video-card { min-width: 0; margin: 0; }
+.solo-video-card .memory-video { background: #422638; border-radius: 0.85rem; box-shadow: 0 0.9rem 1.8rem rgba(92, 48, 65, 0.14); }
+.solo-video-card .memory-video video { width: 100%; max-height: 31rem; aspect-ratio: 3 / 4; object-fit: cover; }
+.solo-video-card:nth-child(2) .memory-video video { aspect-ratio: 3 / 4; }
+.solo-video-card figcaption { display: flex; justify-content: space-between; gap: 0.75rem; padding-top: 0.65rem; color: var(--ink-soft); font-size: 0.67rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.solo-video-card figcaption span:last-child { color: var(--champagne); }
+
 .dedications {
   background:
     linear-gradient(rgba(249, 238, 241, 0.76), rgba(255, 249, 245, 0.82)),
@@ -1274,6 +1303,13 @@ h2 em {
   .memory-card:nth-child(4) { grid-column: span 1; margin: 0; }
   .memory-card:nth-child(2) { margin-top: 2.5rem; }
   .memory-card:nth-child(4) { grid-column: 1 / -1; width: 80%; margin-inline: auto; }
+
+  .solo-videos { margin-top: 4.5rem; padding: 1.25rem; }
+  .solo-videos-heading { display: block; margin-bottom: 1.5rem; }
+  .solo-videos-heading h3 { font-size: clamp(3.2rem, 15vw, 5rem); }
+  .solo-videos-heading > p { margin-top: 1.25rem; }
+  .solo-video-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .solo-video-card .memory-video video { max-height: 32rem; }
 
   .person-record { grid-template-columns: 2.2rem 1fr; gap: 0.75rem 1rem; }
   .person-media,
