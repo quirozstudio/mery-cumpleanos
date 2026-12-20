@@ -190,6 +190,7 @@ window.MERY_CONTENT = {
         signature: 'Irune'
       },
       media: [
+        { type: 'image', src: './media/irune/irune-principal.webp', alt: 'Irune en un recuerdo compartido junto a Mery', width: 960, height: 1280 },
         { type: 'image', src: './media/irune/irune1.webp', alt: 'Mery junto a Irune en un momento compartido', width: 900, height: 1600 },
         { type: 'image', src: './media/irune/irune 2.webp', alt: 'Mery junto a Irune en un recuerdo compartido', width: 900, height: 1600 },
         { type: 'image', src: './media/irune/irune3.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
