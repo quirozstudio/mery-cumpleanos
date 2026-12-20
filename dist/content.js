@@ -168,6 +168,43 @@ window.MERY_CONTENT = {
         signature: 'Ibon'
       },
       media: [{ type: 'image', src: './media/ibon.jpeg', alt: 'Fotografía compartida por Ibon', width: 901, height: 1600 }]
+    },
+    {
+      id: 'irune',
+      name: 'Irune',
+      sourceBasis: 'Identificación confirmada por la carpeta y la dedicatoria proporcionada',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          'Mery, eres una persona súper especial. Desde el primer momento en que te conocí me di cuenta de que no eras de esas personas que aparecen un día y pasan sin dejar huella. Tienes una belleza, una actitud, una personalidad, y una forma de ser que ya le gustaría a más de uno.',
+          'Solo tengo palabras de agradecimiento por tenerte cerca, por estar siempre ahí, tanto en los buenos momentos como en los no tan buenos, por tu apoyo incondicional y por ser una parte tan importante de esta casa de locos.',
+          'Personas como tú no se encuentran todos los días, y qué suerte la nuestra de tenerte en nuestras vidas. Ojalá la vida te devuelva multiplicado todo lo bonito que das a los demás, porque te lo mereces muchísimo.',
+          'No cambies nunca esa manera tan tuya de ser.',
+          '¡Te quiero mucho, Mery! ❤️'
+        ],
+        closing: '',
+        signature: 'Irune'
+      },
+      media: [
+        { type: 'image', src: './media/irune/irune1.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune 2.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune3.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune4.webp', alt: 'Fotografía compartida por Irune', width: 1200, height: 1600 },
+        { type: 'image', src: './media/irune/irune5.webp', alt: 'Fotografía compartida por Irune', width: 1200, height: 1600 },
+        { type: 'image', src: './media/irune/irune6.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune7.webp', alt: 'Fotografía compartida por Irune', width: 1600, height: 900 },
+        { type: 'image', src: './media/irune/irune8.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune9.webp', alt: 'Fotografía compartida por Irune', width: 1600, height: 1200 },
+        { type: 'image', src: './media/irune/irune10.webp', alt: 'Fotografía compartida por Irune', width: 1600, height: 1200 },
+        { type: 'image', src: './media/irune/irune11.webp', alt: 'Fotografía compartida por Irune', width: 1600, height: 1200 },
+        { type: 'image', src: './media/irune/irune12.webp', alt: 'Fotografía compartida por Irune', width: 1600, height: 1200 },
+        { type: 'image', src: './media/irune/irune13.webp', alt: 'Fotografía compartida por Irune', width: 900, height: 1600 },
+        { type: 'image', src: './media/irune/irune14.webp', alt: 'Fotografía compartida por Irune', width: 1200, height: 1599 },
+        { type: 'image', src: './media/irune/grupal1.webp', alt: 'Fotografía grupal compartida por Irune', width: 1200, height: 1600 }
+      ]
     }
   ],
   collectiveArchive: [
