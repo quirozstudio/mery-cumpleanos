@@ -19,8 +19,8 @@ window.MERY_CONTENT = {
       video: './media/videomerybailando.mp4',
       poster: './media/mery-bailando-poster.webp',
       alt: 'Vídeo de Mery bailando',
-      image: './media/mery-portrait.webp',
-      imageAlt: 'Mery en la naturaleza',
+      image: './media/mery-qr-final.webp',
+      imageAlt: 'Lámina de bienvenida de Mery con sus palabras y su imagen',
       label: 'Mery, siempre ella',
       caption: 'La historia empieza aquí.'
     },
