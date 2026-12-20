@@ -285,6 +285,27 @@ window.MERY_CONTENT = {
         signature: 'Tati'
       },
       media: []
+    },
+    {
+      id: 'irantzu',
+      name: 'Irantzu',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado, la dedicatoria y la fotografía recibida',
+      status: 'Una dedicatoria para ti',
+      variant: 'landscape',
+      dedication: {
+        type: 'personal',
+        greeting: '¡Feliz cumpleaños, reinota! ❤️',
+        paragraphs: [
+          'Si algo tengo claro es que, cuanto más te conozco, más me doy cuenta de la suerte que tengo de tenerte en mi vida. No solo por la amiga que eres, sino por la increíble persona que hay detrás.',
+          'Tienes una energía tan bonita, tan auténtica y tan tuya, que pocas personas son capaces de transmitir. Y eso es precisamente lo que te hace tan única y especial.',
+          'Confío muchísimo en ti y sé que vas a conseguir todo lo que te propongas. Nunca pierdas esas ganas que te caracterizan, no dejes de perseguir tus sueños y, sobre todo, nunca dudes de lo mucho que vales.',
+          'Gracias por ser tú, por estar siempre presente, incluso cuando apenas tienes tiempo para ti misma. Ojalá nunca olvides que tú también mereces recibir todo ese cariño que tan generosamente das a los demás.',
+          'Te quiero muchísimo, mucho más de lo que te imaginas, y espero seguir teniendo la suerte de compartir muchos momentos contigo.'
+        ],
+        closing: '¡Un besito enorme, mi reinota! 🫶🏼❤️',
+        signature: 'Irantzu'
+      },
+      media: [{ type: 'image', src: './media/irantzu/irantzu-principal.jpg', alt: 'Irantzu junto a Mery', width: 1280, height: 960 }]
     }
   ],
   collectiveArchive: [
