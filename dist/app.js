@@ -19,8 +19,7 @@
   const heroIntro = document.querySelector('#hero-intro');
   const heroLove = document.querySelector('#hero-love');
   const heroCta = document.querySelector('#hero-cta');
-  const heroVideo = document.querySelector('#hero-video');
-  const heroVideoSource = document.querySelector('#hero-video-source');
+  const heroImage = document.querySelector('#hero-image');
   const heroCoverLabel = document.querySelector('#hero-cover-label');
   const heroCaption = document.querySelector('#hero-caption');
   const collectiveGrid = document.querySelector('#collective-grid');
@@ -105,10 +104,10 @@
   heroIntro.textContent = content.site.home.lead;
   heroLove.textContent = content.site.home.note;
   heroCta.textContent = content.site.home.cta;
-  heroVideo.poster = content.site.home.poster;
-  heroVideo.setAttribute('aria-label', content.site.home.alt);
-  heroVideoSource.src = content.site.home.video;
-  heroVideo.load();
+  if (heroImage) {
+    heroImage.src = content.site.home.image || content.site.cover.src;
+    heroImage.alt = content.site.home.imageAlt || content.site.cover.alt;
+  }
   heroCoverLabel.textContent = content.site.home.label;
   heroCaption.textContent = content.site.home.caption;
 
@@ -118,7 +117,7 @@
       <figcaption><span>${escapeHtml(media.label)}</span><span>${String(index + 1).padStart(2, '0')}</span></figcaption>
     </figure>`).join('');
 
-  peopleList.innerHTML = content.individualArchive.map((person, index) => `
+  if (peopleList) peopleList.innerHTML = content.individualArchive.map((person, index) => `
     <a class="person-record reveal" href="./persona.html?id=${encodeURIComponent(person.id)}">
       <span class="person-index">${String(index + 1).padStart(2, '0')}</span>
       <span class="person-name">${escapeHtml(person.name)}</span>

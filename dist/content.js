@@ -19,6 +19,8 @@ window.MERY_CONTENT = {
       video: './media/videomerybailando.mp4',
       poster: './media/mery-bailando-poster.webp',
       alt: 'Vídeo de Mery bailando',
+      image: './media/mery-portrait.webp',
+      imageAlt: 'Mery en la naturaleza',
       label: 'Mery, siempre ella',
       caption: 'La historia empieza aquí.'
     },
@@ -175,7 +177,8 @@ window.MERY_CONTENT = {
     { src: './media/portada/merycalva.jpeg', alt: 'Mery en un recuerdo compartido', label: 'Siempre ella', width: 1086, height: 1448 },
     { src: './media/portada/patri2.jpeg', alt: 'Fotografía compartida para Mery', label: 'Un recuerdo compartido', width: 1600, height: 1200 },
     { type: 'video', src: './media/portada/meryfregando.mp4', alt: 'Vídeo de Mery fregando', label: 'Vídeo · Mery en acción', width: 474, height: 850 },
-    { type: 'video', src: './media/portada/momentograciosomery.mp4', alt: 'Vídeo de Mery en un momento divertido', label: 'Un momento para sonreír', width: 576, height: 768 }
+    { type: 'video', src: './media/portada/momentograciosomery.mp4', alt: 'Vídeo de Mery en un momento divertido', label: 'Un momento para sonreír', width: 576, height: 768 },
+    { type: 'video', src: './media/videomerybailando.mp4', alt: 'Vídeo de Mery bailando', label: 'Mery, siempre ella', width: 464, height: 832 }
   ],
   friendArchives: [
     {

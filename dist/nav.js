@@ -7,6 +7,7 @@
 
   const activeKey = () => {
     if (path === 'persona.html') return 'dedications';
+      if (path === 'dedicatorias.html') return 'dedications';
     if (path === 'cuadrilla.html') return 'quadrilla';
     const hash = window.location.hash.replace('#', '');
     if (hash === 'archivo') return 'memories';
