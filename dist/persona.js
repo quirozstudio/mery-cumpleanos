@@ -68,7 +68,7 @@
 
   dedication.innerHTML = dedicationBlock(person.dedication);
 
-  const remainingPhotos = media.slice(1);
+  const remainingPhotos = person.includeHeroInGallery ? media : media.slice(1);
   if (remainingPhotos.length) {
     gallery.innerHTML = remainingPhotos.map(imageButton).join('');
   } else {
