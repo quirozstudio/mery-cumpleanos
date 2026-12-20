@@ -1619,5 +1619,5 @@ body {
   .closing-video-copy h2 { margin-top: 1rem; font-size: clamp(3.4rem, 14vw, 5.4rem); line-height: 0.9; }
   .closing-video-copy > p:not(.section-kicker):not(.closing-video-caption) { max-width: 22rem; }
   .closing-video-caption { margin-top: 1.5rem; font-size: 2rem; }
-  .closing-video-toggle { right: 1rem; bottom: 1rem; }
+  .closing-video-toggle { right: 1rem; bottom: 5.75rem; }
 }
