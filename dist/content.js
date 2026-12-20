@@ -226,6 +226,28 @@ window.MERY_CONTENT = {
         signature: 'María ❤️'
       },
       media: []
+    },
+    {
+      id: 'estibaliz',
+      name: 'Estíbaliz',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado, la dedicatoria y las fotografías recibidas',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: '¡Feliz cumpleaños Mery!',
+        paragraphs: [
+          'Hay personas que llegan a un trabajo y lo hacen mucho más bonito, y tú eres una de ellas. Eres una persona increíble, una compañera y amiga de las que valen oro y, sobre todo, felicidad pura. Tienes esa capacidad de contagiar alegría, sacar sonrisas y hacer que cualquier día sea un poquito mejor.',
+          'Ojalá la vida te devuelva multiplicado todo lo bonito que transmites, porque te mereces todo lo bueno del mundo. Nunca pierdas esa luz tan tuya y esa forma tan especial de ser.',
+          '¡Qué suerte coincidir contigo en la vida!'
+        ],
+        closing: '',
+        signature: 'Estíbaliz'
+      },
+      media: [
+        { type: 'image', src: './media/estibaliz/estibaliz1.webp', alt: 'Fotografía compartida por Estíbaliz', width: 960, height: 1280 },
+        { type: 'image', src: './media/estibaliz/estibaliz2.webp', alt: 'Segunda fotografía compartida por Estíbaliz', width: 520, height: 1280 }
+      ]
     }
   ],
   collectiveArchive: [
