@@ -1625,3 +1625,19 @@ body {
   .home-letter-teaser { display: block; }
   .home-letter-teaser .primary-link { margin-top: 1rem; }
 }
+
+/* Keep the quadrilla invitation legible and balanced on narrow screens. */
+@media (max-width: 800px) {
+  .friends-portal { min-height: 36rem; }
+  .friends-portal-link { align-self: flex-start; margin-top: 1.75rem; }
+  .friends-portal-note {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    max-width: 14rem;
+    margin: 3rem 0 0 auto;
+    padding: 0;
+  }
+  .friends-portal-note p { margin-top: 0.9rem; }
+  .friends-portal-note strong { margin-top: 0.9rem; }
+}
