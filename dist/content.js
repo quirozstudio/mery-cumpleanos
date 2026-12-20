@@ -248,6 +248,23 @@ window.MERY_CONTENT = {
         { type: 'image', src: './media/estibaliz/estibaliz1.webp', alt: 'Fotografía compartida por Estíbaliz', width: 960, height: 1280 },
         { type: 'image', src: './media/estibaliz/estibaliz2.webp', alt: 'Segunda fotografía compartida por Estíbaliz', width: 520, height: 1280 }
       ]
+    },
+    {
+      id: 'laura-munoz',
+      name: 'Laura Muñoz',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado y la dedicatoria recibida',
+      status: 'Solo sus palabras',
+      variant: 'text',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          'Muchas felicidades meryyy espero que pases un gran día y te mereces todo lo bonito siempre gracias por ser gran persona y gran cúrrela y estar para todos un abrazo grande ❤️❤️❤️❤️❤️'
+        ],
+        closing: '',
+        signature: 'Laura Muñoz'
+      },
+      media: []
     }
   ],
   collectiveArchive: [
