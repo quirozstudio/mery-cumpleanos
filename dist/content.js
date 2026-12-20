@@ -306,6 +306,26 @@ window.MERY_CONTENT = {
         signature: 'Irantzu'
       },
       media: [{ type: 'image', src: './media/irantzu/irantzu-principal.jpg', alt: 'Irantzu junto a Mery', width: 1280, height: 960 }]
+    },
+    {
+      id: 'ruben',
+      name: 'Rubén',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado y la dedicatoria recibida',
+      status: 'Solo sus palabras',
+      variant: 'text',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          'Gracias, Mery, por estar siempre ahí, por hacernos los días más fáciles y por aportar ese toque de alegría que tanto se agradece.',
+          'A veces, los pequeños gestos del día a día son los que más significan, y tú tienes esa bonita capacidad de hacer que todo sea un poquito mejor.',
+          'Espero que nunca pierdas esa forma tan especial de ser y que recibas todo lo bueno que aportas a quienes te rodean.',
+          '¡Feliz cumpleaños, Mery! ❤️'
+        ],
+        closing: '',
+        signature: 'Rubén'
+      },
+      media: []
     }
   ],
   collectiveArchive: [
