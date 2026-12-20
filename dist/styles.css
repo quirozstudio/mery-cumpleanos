@@ -556,13 +556,17 @@ h2 em {
 .quadrilla-intro-media figcaption { margin-top: 1rem; color: var(--champagne); font-family: var(--hand); font-size: 1.5rem; text-align: right; transform: rotate(-2deg); }
 
 .closing-video-section[hidden] { display: none; }
-.closing-video-card { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(14rem, 0.45fr); gap: clamp(2rem, 7vw, 7rem); align-items: center; padding: clamp(2rem, 6vw, 5rem); color: var(--ivory); background: linear-gradient(120deg, rgba(55, 27, 38, 0.96), rgba(84, 45, 59, 0.82)), url('./media/nature-sunset.webp') center / cover no-repeat; }
-.closing-video-copy h2 { max-width: 10ch; color: var(--ivory); }
-.closing-video-copy h2 em { color: var(--champagne); }
-.closing-video-copy > p:not(.section-kicker) { max-width: 25rem; color: rgba(255, 249, 245, 0.78); }
-.closing-video-card figure { margin: 0; }
-.closing-video-card video { display: block; width: 100%; max-height: 34rem; background: #422638; object-fit: cover; }
-.closing-video-card figcaption { padding-top: 0.7rem; color: var(--champagne); font-family: var(--hand); font-size: 1.4rem; text-align: right; }
+.closing-video-card { position: relative; min-height: min(78svh, 52rem); display: grid; place-items: center; overflow: hidden; padding: clamp(3rem, 8vw, 7rem); color: var(--ivory); background: #422638; }
+.closing-video-card::after { position: absolute; z-index: 1; inset: 0; pointer-events: none; content: ''; background: linear-gradient(90deg, rgba(55, 27, 38, 0.88), rgba(55, 27, 38, 0.48) 48%, rgba(55, 27, 38, 0.55)), linear-gradient(0deg, rgba(55, 27, 38, 0.42), transparent 42%, rgba(55, 27, 38, 0.22)); }
+.closing-video-background { position: absolute; z-index: 0; inset: 0; margin: 0; }
+.closing-video-background video { display: block; width: 100%; height: 100%; background: #422638; object-fit: cover; object-position: center; }
+.closing-video-copy { position: relative; z-index: 2; width: min(100%, 48rem); margin: 0 auto; text-align: center; }
+.closing-video-copy .section-kicker { color: var(--champagne); }
+.closing-video-copy h2 { max-width: none; margin: 1.2rem auto 1.4rem; color: var(--ivory); font-size: clamp(3.2rem, 7vw, 7rem); }
+.closing-video-copy > p:not(.section-kicker):not(.closing-video-caption) { max-width: 38rem; margin-inline: auto; color: rgba(255, 249, 245, 0.88); font-size: clamp(1rem, 1.6vw, 1.25rem); }
+.closing-video-caption { margin: 2rem auto 0; color: var(--champagne); font-family: var(--hand); font-size: clamp(1.7rem, 3vw, 2.6rem); transform: rotate(-3deg); }
+.closing-video-toggle { position: absolute; z-index: 3; right: 1.25rem; bottom: 1.25rem; padding: 0.7rem 0.95rem; color: var(--ivory); background: rgba(55, 27, 38, 0.52); border: 1px solid rgba(255, 249, 245, 0.45); border-radius: 99px; cursor: pointer; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; backdrop-filter: blur(0.7rem); }
+.closing-video-toggle:hover, .closing-video-toggle:focus-visible { background: rgba(55, 27, 38, 0.78); }
 
 .handwritten {
   font-family: var(--hand);
@@ -1606,4 +1610,14 @@ body {
   }
   .friends-portal-note p { margin-top: 0.9rem; }
   .friends-portal-note strong { margin-top: 0.9rem; }
+}
+
+@media (max-width: 800px) {
+  .closing-video-card { min-height: min(78svh, 48rem); padding: 3.5rem 1.25rem 5rem; }
+  .closing-video-card::after { background: linear-gradient(180deg, rgba(55, 27, 38, 0.5), rgba(55, 27, 38, 0.68) 58%, rgba(55, 27, 38, 0.82)); }
+  .closing-video-background video { object-position: center center; }
+  .closing-video-copy h2 { margin-top: 1rem; font-size: clamp(3.4rem, 14vw, 5.4rem); line-height: 0.9; }
+  .closing-video-copy > p:not(.section-kicker):not(.closing-video-caption) { max-width: 22rem; }
+  .closing-video-caption { margin-top: 1.5rem; font-size: 2rem; }
+  .closing-video-toggle { right: 1rem; bottom: 1rem; }
 }

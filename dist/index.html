@@ -10,10 +10,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css?v=20" />
-    <script src="./content.js?v=22"></script>
-    <script defer src="./nav.js?v=2"></script>
-    <script defer src="./app.js?v=12"></script>
+    <link rel="stylesheet" href="./styles.css?v=21" />
+    <script src="./content.js?v=23"></script>
+    <script defer src="./nav.js?v=3"></script>
+    <script defer src="./app.js?v=13"></script>
   </head>
   <body>
     <a class="skip-link" href="#archivo">Saltar al archivo</a>
@@ -55,7 +55,7 @@
           <a href="#archivo">Recuerdos</a>
           <a href="./dedicatorias.html">Dedicatorias</a>
           <a href="#amigas">Tu cuadrilla</a>
-          <a href="#cierre">Para ti</a>
+          <a href="#cierre-video">Para ti</a>
         </nav>
       </header>
 
@@ -113,7 +113,7 @@
             <span class="home-shortcut-label">Sorpresas</span>
             <span class="home-shortcut-arrow" aria-hidden="true">↗</span>
           </a>
-          <a class="home-shortcut home-shortcut--gift" href="#cierre" data-nav-target="gift">
+          <a class="home-shortcut home-shortcut--gift" href="#cierre-video" data-nav-target="gift">
             <span class="home-shortcut-icon" aria-hidden="true">✧</span>
             <span class="home-shortcut-label">Un mensaje para ti</span>
             <span class="home-shortcut-arrow" aria-hidden="true">↗</span>
@@ -179,25 +179,16 @@
 
         <section class="closing-video-section section-wrap" id="cierre-video" aria-labelledby="closing-video-title" hidden>
           <div class="closing-video-card">
+            <figure class="closing-video-background">
+              <video id="closing-video" autoplay muted loop playsinline preload="auto" aria-label="Vídeo de Mery dando vueltas bajo la lluvia"></video>
+            </figure>
             <div class="closing-video-copy">
-              <p class="section-kicker">Un último recuerdo</p>
+              <p class="section-kicker">Para terminar, Mery</p>
               <h2 id="closing-video-title"></h2>
               <p id="closing-video-note"></p>
+              <p class="closing-video-caption" id="closing-video-caption"></p>
             </div>
-            <figure>
-              <video id="closing-video" controls playsinline preload="metadata"></video>
-              <figcaption id="closing-video-caption"></figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <section class="closing section-wrap reveal" id="cierre" aria-labelledby="closing-title">
-          <div class="closing-card">
-            <p class="section-kicker">04 / Para terminar</p>
-            <span class="closing-mark" aria-hidden="true">M</span>
-            <h2 id="closing-title"></h2>
-            <p id="closing-note"></p>
-            <span class="closing-status" id="closing-status"></span>
+            <button class="closing-video-toggle" id="closing-video-toggle" type="button" aria-pressed="false">Pausar vídeo</button>
           </div>
         </section>
       </main>
@@ -225,7 +216,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3" /><circle cx="17" cy="10" r="2.5" /><path d="M3 20c0-3.5 2.4-6 6-6s6 2.5 6 6M15 15c3.4-.2 5.7 1.6 6 5" /></svg>
         <span>Cuadrilla</span>
       </a>
-      <a href="#cierre" data-nav="gift" aria-label="Regalo">
+      <a href="#cierre-video" data-nav="gift" aria-label="Regalo">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v11H3zM2 7h20v3H2zM12 7v14M12 7H8.5a2.5 2.5 0 1 1 2.2-3.7L12 7Zm0 0h3.5a2.5 2.5 0 1 0-2.2-3.7L12 7Z" /></svg>
         <span>Regalo</span>
       </a>

@@ -35,9 +35,9 @@ window.MERY_CONTENT = {
     closingVideo: {
       src: './media/idoia/v1.mp4',
       alt: 'Vídeo de Mery dando vueltas bajo la lluvia',
-      title: 'Mery, bajo la lluvia.',
-      note: 'Un instante para cerrar este recorrido con una sonrisa.',
-      caption: 'Un recuerdo solo para ti.',
+      title: 'Qué suerte tenerte, Mery.',
+      note: 'Este regalo nace de todas las personas que te quieren y de los recuerdos que todavía nos quedan por crear contigo.',
+      caption: 'Con todo nuestro cariño',
       width: 1024,
       height: 576
     },

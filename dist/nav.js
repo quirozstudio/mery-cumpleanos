@@ -13,7 +13,7 @@
     if (hash === 'archivo') return 'memories';
     if (hash === 'dedicatorias') return 'dedications';
     if (hash === 'amigas') return 'quadrilla';
-    if (hash === 'cierre') return 'gift';
+    if (hash === 'cierre' || hash === 'cierre-video') return 'gift';
     return 'home';
   };
 

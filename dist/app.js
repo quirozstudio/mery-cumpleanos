@@ -24,14 +24,12 @@
   const heroCaption = document.querySelector('#hero-caption');
   const collectiveGrid = document.querySelector('#collective-grid');
   const peopleList = document.querySelector('#people-list');
-  const closingTitle = document.querySelector('#closing-title');
-  const closingNote = document.querySelector('#closing-note');
-  const closingStatus = document.querySelector('#closing-status');
   const closingVideoSection = document.querySelector('#cierre-video');
   const closingVideoTitle = document.querySelector('#closing-video-title');
   const closingVideoNote = document.querySelector('#closing-video-note');
   const closingVideo = document.querySelector('#closing-video');
   const closingVideoCaption = document.querySelector('#closing-video-caption');
+  const closingVideoToggle = document.querySelector('#closing-video-toggle');
   const quadrillaPortalLink = document.querySelector('.friends-portal-link');
   const quadrillaIntroDialog = document.querySelector('#quadrilla-intro-dialog');
   const quadrillaIntroVideo = document.querySelector('#quadrilla-intro-video');
@@ -128,20 +126,39 @@
       <span class="person-open">Abrir carta <span aria-hidden="true">↗</span></span>
     </a>`).join('');
 
-  closingTitle.textContent = content.closing.title;
-  closingNote.textContent = content.closing.note;
-  closingStatus.textContent = content.closing.status;
-
   if (content.site.closingVideo?.src && closingVideoSection && closingVideo) {
     const finalVideo = content.site.closingVideo;
     closingVideoSection.hidden = false;
-    closingVideoTitle.textContent = finalVideo.title || 'Y todavía quedan recuerdos por vivir.';
-    closingVideoNote.textContent = finalVideo.note || '';
+    closingVideoTitle.textContent = finalVideo.title || content.closing.title || 'Qué suerte tenerte, Mery.';
+    closingVideoNote.textContent = finalVideo.note || content.closing.note || '';
     closingVideo.src = finalVideo.src;
     closingVideo.width = finalVideo.width || 474;
     closingVideo.height = finalVideo.height || 850;
     closingVideo.setAttribute('aria-label', finalVideo.alt || 'Último recuerdo de Mery');
-    closingVideoCaption.textContent = finalVideo.caption || '';
+    closingVideoCaption.textContent = finalVideo.caption || content.closing.status || 'Con todo nuestro cariño';
+    closingVideo.autoplay = true;
+    closingVideo.muted = true;
+    closingVideo.loop = true;
+    closingVideo.playsInline = true;
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const syncVideoToggle = () => {
+      const paused = closingVideo.paused;
+      closingVideoToggle?.setAttribute('aria-pressed', String(paused));
+      if (closingVideoToggle) closingVideoToggle.textContent = paused ? 'Reproducir vídeo' : 'Pausar vídeo';
+    };
+    const startBackgroundVideo = () => {
+      if (!reducedMotion) closingVideo.play().catch(() => {});
+      syncVideoToggle();
+    };
+    closingVideo.addEventListener('loadeddata', startBackgroundVideo, { once: true });
+    closingVideo.addEventListener('play', syncVideoToggle);
+    closingVideo.addEventListener('pause', syncVideoToggle);
+    closingVideoToggle?.addEventListener('click', () => {
+      if (closingVideo.paused) closingVideo.play().catch(() => {});
+      else closingVideo.pause();
+    });
+    if (closingVideo.readyState >= 2) startBackgroundVideo();
   }
 
   const openQuadrilla = () => {
