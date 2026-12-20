@@ -326,6 +326,28 @@ window.MERY_CONTENT = {
         signature: 'Rubén'
       },
       media: []
+    },
+    {
+      id: 'sarita',
+      name: 'Sarita',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado, la fotografía de la carpeta y la pieza visual recibida',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: 'Una encargada, una amiga aún mejor.',
+        paragraphs: [
+          'Porque con una sonrisa y una buena mesa, todo sabe mejor.',
+          'Porque María K se implica de verdad, cuida a su equipo como si fuera su familia, y se asegura de que todos se sientan bien.',
+          'Siempre está ahí, con una sonrisa, un consejo y una palabra bonita. ¡Hace que el club sea un lugar aún mejor!'
+        ],
+        closing: '¡GRACIAS POR TODO, MARÍA K!',
+        signature: 'Sarita'
+      },
+      media: [
+        { type: 'image', src: './media/sarita/sarita-principal.jpeg', alt: 'Sarita junto a Mery', width: 3024, height: 4032 },
+        { type: 'image', src: './media/sarita/sarita-dedicatoria.jpg', alt: 'Dedicatoria visual de Sarita para Mery', width: 853, height: 1280 }
+      ]
     }
   ],
   collectiveArchive: [
