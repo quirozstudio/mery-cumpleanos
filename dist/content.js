@@ -458,6 +458,25 @@ window.MERY_CONTENT = {
         { type: 'image', src: './media/bryans/bryans1.jpg', alt: 'Fotografía compartida por Bryans', width: 1152, height: 2048 },
         { type: 'image', src: './media/bryans/bryans2.jpg', alt: 'Fotografía compartida por Bryans', width: 960, height: 1280 }
       ]
+    },
+    {
+      id: 'santi',
+      name: 'Santi',
+      sourceBasis: 'Identificación confirmada por el nombre, la dedicatoria y la fotografía recibida',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: 'Meryyyyyyy, felicidades bro.',
+        paragraphs: [
+          'Gracias por acogerme y hacer que los findes en el Tenis sean más amenos. A pesar de que me grites cuando me toca ir a comer, te aprecio muchísimo y te valoro como una gran amiga. Disfruta mucho el 25 como si fuera tuyo y no el de Jesuscristo nuestro Señor.'
+        ],
+        closing: '',
+        signature: 'Santi'
+      },
+      media: [
+        { type: 'image', src: './media/santi/santi1.jpg', alt: 'Fotografía compartida por Santi', width: 960, height: 1280 }
+      ]
     }
   ],
   collectiveArchive: [
