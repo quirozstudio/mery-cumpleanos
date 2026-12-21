@@ -76,6 +76,96 @@
   .gift-fullscreen span, .gift-close a span { transition: none; }
 }
 
+/* Contrast pass: keep the sunset atmosphere while giving every message a clear reading field. */
+.gift-header { border-bottom-color: rgba(255, 249, 245, 0.18); }
+.gift-brand, .gift-back { color: rgba(255, 249, 245, 0.78); }
+.gift-brand:hover, .gift-brand:focus-visible, .gift-back:hover, .gift-back:focus-visible { color: #ffd2ad; }
+
+.gift-copy h1 {
+  width: max-content;
+  max-width: min(46vw, 31rem);
+  padding: 0.65rem 1rem 0.72rem 0.3rem;
+  background: linear-gradient(120deg, rgba(28, 17, 39, 0.6), rgba(28, 17, 39, 0.22));
+  border: 1px solid rgba(255, 249, 245, 0.15);
+  border-radius: 1.35rem;
+  box-shadow: 0 1.2rem 3rem rgba(23, 12, 31, 0.18);
+  backdrop-filter: blur(12px);
+  text-shadow: 0 0.4rem 1.2rem rgba(20, 10, 28, 0.38);
+}
+
+.gift-copy .gift-kicker,
+.gift-copy .gift-lead,
+.gift-copy .gift-signature {
+  text-shadow: 0 0.25rem 0.8rem rgba(20, 10, 28, 0.42);
+}
+
+.gift-copy .gift-lead {
+  padding: 0.65rem 0.8rem;
+  background: rgba(30, 17, 38, 0.4);
+  border: 1px solid rgba(255, 249, 245, 0.14);
+  border-radius: 0.8rem;
+  backdrop-filter: blur(10px);
+}
+
+.gift-featured-quote {
+  padding: 1rem 1.05rem 1.15rem;
+  background: rgba(35, 18, 42, 0.52);
+  border: 1px solid rgba(255, 249, 245, 0.18);
+  border-radius: 1.15rem;
+  box-shadow: 0 1rem 2.5rem rgba(23, 12, 31, 0.2);
+  backdrop-filter: blur(12px);
+  text-shadow: 0 0.25rem 0.8rem rgba(20, 10, 28, 0.35);
+}
+
+.gift-words-heading {
+  padding: 1.4rem 1.25rem 1.7rem;
+  background: rgba(35, 18, 42, 0.46);
+  border: 1px solid rgba(255, 249, 245, 0.18);
+  border-radius: 1.35rem;
+  box-shadow: 0 1rem 2.5rem rgba(23, 12, 31, 0.16);
+  backdrop-filter: blur(12px);
+}
+
+.gift-words .gift-kicker { color: #ffd2ad; }
+.gift-words h2 { color: var(--ivory); text-shadow: 0 0.35rem 1rem rgba(20, 10, 28, 0.32); }
+.gift-words h2 em { color: #ffd2ad; }
+
+.gift-close { background: rgba(35, 18, 42, 0.18); }
+.gift-close p { color: var(--ivory); text-shadow: 0 0.35rem 1rem rgba(20, 10, 28, 0.34); }
+.gift-close a { color: #ffe1be; }
+.gift-footer { color: rgba(255, 249, 245, 0.72); }
+
+@media (max-width: 800px) {
+  .gift-copy {
+    background: linear-gradient(145deg, rgba(27, 17, 36, 0.62), rgba(58, 28, 50, 0.42));
+    border-color: rgba(255, 249, 245, 0.28);
+    box-shadow: 0 1.3rem 3rem rgba(24, 13, 31, 0.2);
+    backdrop-filter: blur(16px);
+  }
+
+  .gift-copy h1 {
+    width: auto;
+    max-width: none;
+    padding: 0.45rem 0 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: 0 0.45rem 1.25rem rgba(20, 10, 28, 0.46);
+    margin-top: 0.35rem;
+  }
+
+  .gift-copy .gift-featured-quote {
+    padding: 0.9rem 0.95rem 1rem;
+    background: rgba(30, 17, 38, 0.42);
+    border-color: rgba(255, 249, 245, 0.2);
+  }
+
+  .gift-words-heading {
+    padding: 1.25rem 1rem 1.5rem;
+  }
+}
+
 /* Dani's page: a distinct sunset editorial composition. */
 .gift-page {
   --gift-serif: 'Bodoni Moda', var(--serif);
