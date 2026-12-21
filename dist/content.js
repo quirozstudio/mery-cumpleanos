@@ -428,6 +428,36 @@ window.MERY_CONTENT = {
         { type: 'image', src: './media/miri/miri4.jpg', alt: 'Fotografía compartida por Miri', width: 960, height: 1280 },
         { type: 'image', src: './media/miri/miri5.jpg', alt: 'Fotografía compartida por Miri', width: 720, height: 1280 }
       ]
+    },
+    {
+      id: 'bryans',
+      name: 'Bryans',
+      sourceBasis: 'Identificación confirmada por el nombre, la dedicatoria y las fotografías recibidas',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: 'Bro… ¿Qué decirte a ti?',
+        paragraphs: [
+          'Queríamos darte esta grandísima sorpresa porque, por una vez, queríamos que fueras tú quien recibiera todo ese cariño que tantas veces nos regalas. Que pudieras verte a través de nuestros ojos y darte cuenta de lo importante que eres para nosotros.',
+          'De ti he aprendido muchas cosas, entre ellas que hay que vivir la vida, como tantas veces me dices. ¡Qué diferencia, bro!, cuando estamos juntos. Qué fácil es olvidarse de todo cuando nos ponemos a hacer el tonto y a reírnos de cualquier cosa.',
+          'Eres una gran amiga, mi compañera de secretos, de confidencias y de locuras. Me encanta lo mucho que coincidimos en tantas cosas y espero seguir haciéndote mear de la risa durante muchísimos años.',
+          'Eres de esas personas a las que solo quiero ver sonreír. Y si para verte feliz tuviera que dar un brazo o cortármelo, lo haría sin pensármelo dos veces.',
+          'Gracias por existir, Mery. Gracias por ese corazón tan grande que tienes y por haberme ayudado tanto, incluso en momentos en los que ni tú misma te has dado cuenta de cuánto lo necesitaba.',
+          'Quizás no te lo diga tantas veces como debería, pero qué suerte la mía haber coincidido contigo en esta vida.',
+          'Seguiremos celebrando la vida, haciendo locuras, contándonos nuestros secretos y riéndonos hasta que nos duela la barriga. Y, aunque la vida nos lleve por diferentes caminos, espero que nunca dejemos de formar parte del camino del otro.',
+          'Ojalá esta sorpresa consiga emocionarte y hacerte entender un poquito más lo mucho que te queremos. Porque hoy te toca a ti recibir todo lo bonito que dejas en los demás.',
+          'Te quiero muchísimo, bro.',
+          'Y recuerda que aquí tienes a tu amigo, tu panchito panzón, para toda la vida. ❤️',
+          '¡Feliz cumpleaños, Mery!'
+        ],
+        closing: '',
+        signature: 'Bryans'
+      },
+      media: [
+        { type: 'image', src: './media/bryans/bryans1.jpg', alt: 'Fotografía compartida por Bryans', width: 1152, height: 2048 },
+        { type: 'image', src: './media/bryans/bryans2.jpg', alt: 'Fotografía compartida por Bryans', width: 960, height: 1280 }
+      ]
     }
   ],
   collectiveArchive: [
