@@ -183,6 +183,7 @@ h1 em, h2 em { color: var(--terracotta); font-style: normal; }
 .entry-heading h3 { margin: 0; color: var(--terracotta); font-size: clamp(3.8rem, 7vw, 7rem); }
 .entry-note { max-width: 17rem; margin: 0 0 0.5rem; color: var(--terracotta); font-family: var(--hand); font-size: 1.5rem; line-height: 1; text-align: right; transform: rotate(-2deg); }
 .entry-grid { display: grid; grid-template-columns: minmax(15rem, 0.55fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.entry-grid-story-only { grid-template-columns: 1fr; }
 .entry-story { min-width: 0; }
 .dedication-card { padding: clamp(1.5rem, 4vw, 3rem); color: var(--ink); background: rgba(255, 250, 244, 0.8); border-top: 3px solid var(--champagne); box-shadow: 1rem 1rem 0 rgba(210, 183, 141, 0.25); backdrop-filter: blur(12px); }
 .dedication-greeting { margin-bottom: 1.5rem; color: var(--terracotta); font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1; }

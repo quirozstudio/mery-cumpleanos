@@ -630,6 +630,29 @@ window.MERY_CONTENT = {
       ],
       videos: []
     },
+    {
+      id: 'itxaso',
+      name: 'Itxaso',
+      sourceBasis: 'Incorporación confirmada por el usuario y el vídeo recibido',
+      note: 'Gracias por ser casa, incluso cuando estáis lejos.',
+      dedication: {
+        type: 'personal',
+        greeting: 'Mery, o como te tengo guardada desde hace mil años, LaMeryytechnooaudi🔊💗',
+        paragraphs: [
+          'Tenemos nuestros más y nuestros menos, como todas. Temporadas de hablar todos los días y temporadas de hablar menos, de no saber ni por dónde anda la otra.',
+          'Y lo bonito es que no cambia nada. Que da igual el tiempo que pase, siempre volvemos al mismo sitio: juntas.',
+          'Me alegro tanto de seguir a tu lado, de sumar un año más contigo y de pensar en todos los que nos quedan. Porque si algo tengo claro es que quiero seguir celebrándote muchos años más.',
+          'Y poco se habla de los viajes que nos esperan... porque Sri Lanka no ha sido un viaje más, ha sido el principio de un sinfín.',
+          'Gracias por ser casa, incluso cuando estamos lejos.'
+        ],
+        closing: 'Feliz vuelta al sol. Te quiero muchísimo.',
+        signature: 'Itxaso'
+      },
+      photos: [],
+      videos: [
+        { src: './media/itxaso/itxaso.mp4', label: 'Un mensaje que llega desde lejos', width: 464, height: 832 }
+      ]
+    },
   ],
   closing: {
     status: 'Con todo nuestro cariño',

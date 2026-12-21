@@ -29,14 +29,14 @@
       </p>
     </section>` : '';
 
-  const friendArchives = content.friendArchives.filter((archive) => ['maider', 'alba', 'idoia', 'aimar', 'andrea', 'ibon'].includes(archive.id));
+  const friendArchives = content.friendArchives.filter((archive) => ['maider', 'alba', 'idoia', 'aimar', 'andrea', 'itxaso'].includes(archive.id));
   const entries = [
     friendArchives.find((archive) => archive.id === 'maider'),
     friendArchives.find((archive) => archive.id === 'alba'),
     friendArchives.find((archive) => archive.id === 'idoia'),
     friendArchives.find((archive) => archive.id === 'aimar'),
     friendArchives.find((archive) => archive.id === 'andrea'),
-    friendArchives.find((archive) => archive.id === 'ibon')
+    friendArchives.find((archive) => archive.id === 'itxaso')
   ].filter(Boolean);
 
   const videoRoot = document.querySelector('#quadrilla-videos');
@@ -72,15 +72,15 @@
         </div>
         ${entry.note ? `<p class="entry-note">${escapeHtml(entry.note)}</p>` : ''}
       </header>
-      <div class="entry-grid">
+      <div class="entry-grid${entry.photos.length ? '' : ' entry-grid-story-only'}">
         <div class="entry-story">
           ${dedicationBlock(entry.dedication)}
         </div>
-        <div class="entry-media">
+        ${entry.photos.length ? `<div class="entry-media">
           <div class="memory-gallery">
             ${entry.photos.map((media) => photoButton(media)).join('')}
           </div>
-        </div>
+        </div>` : ''}
       </div>
     </article>`).join('');
 
