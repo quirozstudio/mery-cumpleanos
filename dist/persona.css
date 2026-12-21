@@ -82,6 +82,27 @@
   border: 1px dashed var(--old-rose);
 }
 
+.person-hero-audio {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  aspect-ratio: 4 / 5;
+  place-items: center;
+  align-content: center;
+  gap: 0.8rem;
+  padding: 2rem;
+  color: var(--ivory);
+  background: linear-gradient(145deg, rgba(147, 84, 108, 0.92), rgba(62, 45, 54, 0.96));
+  border: 0.65rem solid var(--ivory);
+  box-shadow: 1.25rem 1.5rem 3rem rgba(147, 84, 108, 0.16);
+  text-align: center;
+}
+
+.person-hero-audio .section-kicker { color: var(--champagne); }
+.person-hero-audio strong { font-family: var(--serif); font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 500; line-height: 0.95; }
+.person-hero-audio > span:last-child { color: rgba(255, 249, 245, 0.76); font-family: var(--hand); font-size: 1.45rem; }
+.person-hero-audio-mark { display: grid; width: 4.5rem; height: 4.5rem; place-items: center; color: var(--burgundy); background: var(--champagne); border-radius: 50%; font-size: 2.4rem; line-height: 1; }
+
 .person-content {
   background:
     linear-gradient(rgba(249, 238, 241, 0.76), rgba(255, 249, 245, 0.84)),
@@ -105,9 +126,18 @@
 }
 
 .person-gallery-section,
-.person-videos-section {
+.person-videos-section,
+.person-audio-section {
   margin-top: clamp(5rem, 10vw, 9rem);
 }
+
+.person-audio-grid { max-width: 48rem; margin-inline: auto; }
+.person-audio-card { margin: 0; padding: clamp(1.4rem, 4vw, 2.4rem); color: var(--ink); background: rgba(255, 249, 245, 0.78); border-top: 3px solid var(--champagne); border-radius: 1.25rem; box-shadow: 0 1rem 2rem rgba(92, 48, 65, 0.1); }
+.person-audio-card-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.4rem; }
+.person-audio-card-head .section-kicker { margin-bottom: 0.35rem; }
+.person-audio-card-head h3 { margin: 0; color: var(--burgundy); font-family: var(--serif); font-size: clamp(1.7rem, 4vw, 2.5rem); font-weight: 500; }
+.person-audio-mark { display: grid; flex: 0 0 3.4rem; width: 3.4rem; height: 3.4rem; place-items: center; color: var(--ivory); background: var(--burgundy); border-radius: 50%; font-size: 1.8rem; }
+.person-audio-card audio { width: 100%; accent-color: var(--burgundy); }
 
 .person-gallery-grid {
   display: grid;
@@ -184,6 +214,7 @@
   .person-gallery-grid .media-button:nth-child(2) { grid-column: span 1; margin-top: 0; }
   .person-gallery-grid .media-button:nth-child(3n) { margin-top: 1rem; }
   .person-video-grid { grid-template-columns: 1fr; }
+  .person-hero-audio { width: 100%; }
 }
 
 /* App shell alignment */

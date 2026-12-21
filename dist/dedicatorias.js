@@ -22,6 +22,10 @@
     return source.length > 146 ? `${source.slice(0, 143).trimEnd()}…` : source;
   };
 
+  const mediaPreview = (media) => media.type === 'audio'
+    ? `<span class="directory-card-audio" aria-label="${escapeHtml(media.alt)}"><span class="directory-card-audio-mark" aria-hidden="true">♪</span><strong>Audio</strong><small>Escuchar mensaje</small></span>`
+    : `<img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />`;
+
   const render = () => {
     directory.innerHTML = people.map((person, index) => {
       const media = mediaFor(person)[0];
@@ -29,7 +33,7 @@
         <a class="directory-card" href="./persona.html?id=${encodeURIComponent(person.id)}">
           <span class="directory-card-index">${String(index + 1).padStart(2, '0')}</span>
           <span class="directory-card-media">
-            ${media ? `<img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />` : '<span>Solo sus palabras</span>'}
+            ${media ? mediaPreview(media) : '<span>Solo sus palabras</span>'}
           </span>
           <span class="directory-card-copy">
             <strong>${escapeHtml(person.name)}</strong>

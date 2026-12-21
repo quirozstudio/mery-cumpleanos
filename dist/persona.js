@@ -11,6 +11,8 @@
   const lead = document.querySelector('#person-lead');
   const heroPhoto = document.querySelector('#person-hero-photo');
   const dedication = document.querySelector('#person-dedication');
+  const audioSection = document.querySelector('#person-audio-section');
+  const audioRoot = document.querySelector('#person-audio');
   const gallerySection = document.querySelector('#person-gallery-section');
   const gallery = document.querySelector('#person-gallery');
   const videosSection = document.querySelector('#person-videos-section');
@@ -27,6 +29,18 @@
     <button class="media-button" type="button" data-media-src="${escapeHtml(media.src)}" data-media-alt="${escapeHtml(media.alt)}" aria-label="Abrir fotografía">
       <img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="lazy" decoding="async" />
     </button>`;
+
+  const audioPlayer = (media) => `
+    <figure class="person-audio-card">
+      <div class="person-audio-card-head">
+        <span class="person-audio-mark" aria-hidden="true">♪</span>
+        <div>
+          <p class="section-kicker">Mensaje de voz</p>
+          <h3>${escapeHtml(media.label || 'Escuchar el mensaje')}</h3>
+        </div>
+      </div>
+      <audio controls preload="metadata" src="${escapeHtml(media.src)}" aria-label="${escapeHtml(media.alt)}"></audio>
+    </figure>`;
 
   const dedicationBlock = (entry) => entry ? `
     <section class="dedication-card person-letter" aria-label="Dedicatoria de ${escapeHtml(entry.signature)}">
@@ -46,6 +60,8 @@
     </section>`;
 
   const media = person.media || person.photos || [];
+  const imageMedia = media.filter((item) => item.type !== 'audio');
+  const audioMedia = media.filter((item) => item.type === 'audio');
   const personName = person.name;
   const hasDedication = Boolean(person.dedication);
 
@@ -56,19 +72,33 @@
     ? (person.note || 'Una voz, unas fotografías y todo lo que quiso dejarte por escrito.')
     : 'La fotografía ya está aquí. Este rincón queda listo para guardar sus palabras.';
 
-  if (media[0]) {
+  if (imageMedia[0]) {
     heroPhoto.innerHTML = `
       <div class="person-hero-photo-frame">
-        <img src="${escapeHtml(media[0].src)}" alt="${escapeHtml(media[0].alt)}" width="${media[0].width}" height="${media[0].height}" />
+        <img src="${escapeHtml(imageMedia[0].src)}" alt="${escapeHtml(imageMedia[0].alt)}" width="${imageMedia[0].width}" height="${imageMedia[0].height}" />
       </div>
       <figcaption>Un recuerdo de ${escapeHtml(personName)}.</figcaption>`;
+  } else if (audioMedia[0]) {
+    heroPhoto.innerHTML = `
+      <div class="person-hero-audio">
+        <span class="person-hero-audio-mark" aria-hidden="true">♪</span>
+        <span class="section-kicker">Un mensaje para ti</span>
+        <strong>La voz de ${escapeHtml(personName)}</strong>
+        <span>Un recuerdo que se escucha.</span>
+      </div>
+      <figcaption>Una voz para Mery.</figcaption>`;
   } else {
     heroPhoto.innerHTML = '<div class="person-hero-placeholder">Una carta hecha de palabras</div>';
   }
 
   dedication.innerHTML = dedicationBlock(person.dedication);
 
-  const remainingPhotos = person.includeHeroInGallery ? media : media.slice(1);
+  if (audioMedia.length) {
+    audioRoot.innerHTML = audioMedia.map(audioPlayer).join('');
+    audioSection.hidden = false;
+  }
+
+  const remainingPhotos = person.includeHeroInGallery ? imageMedia : imageMedia.slice(1);
   if (remainingPhotos.length) {
     gallery.innerHTML = remainingPhotos.map(imageButton).join('');
   } else {

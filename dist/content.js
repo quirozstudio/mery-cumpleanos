@@ -388,6 +388,23 @@ window.MERY_CONTENT = {
         { type: 'image', src: './media/angie/angie1.jpg', alt: 'Angie junto a Mery', width: 961, height: 1280 },
         { type: 'image', src: './media/angie/angie2.jpg', alt: 'Angie junto a Mery en un recuerdo compartido', width: 961, height: 1280 }
       ]
+    },
+    {
+      id: 'mikel',
+      name: 'Mikel',
+      sourceBasis: 'Incorporación confirmada por el audio recibido',
+      status: 'Un mensaje de voz para Mery',
+      variant: 'audio',
+      dedication: {
+        type: 'audio',
+        greeting: 'Un mensaje de voz para ti',
+        paragraphs: [],
+        closing: '',
+        signature: 'Mikel'
+      },
+      media: [
+        { type: 'audio', src: './media/mikel/mikel-mensaje.opus', alt: 'Audio de Mikel para Mery', label: 'Escuchar el mensaje de Mikel' }
+      ]
     }
   ],
   collectiveArchive: [
