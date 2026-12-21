@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#93546C" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="description" content="Un regalo especial de Dani para Mery." />
+    <title>Un regalo para Mery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=25" />
+    <link rel="stylesheet" href="./regalo.css?v=1" />
+    <script defer src="./nav.js?v=4"></script>
+    <script defer src="./regalo.js?v=1"></script>
+  </head>
+  <body class="gift-page">
+    <a class="skip-link" href="#regalo-video">Ir al vídeo</a>
+
+    <div class="gift-shell">
+      <header class="gift-header">
+        <a class="gift-brand" href="./index.html#inicio" aria-label="Volver a la experiencia de Mery">
+          <span class="gift-brand-mark" aria-hidden="true">M</span>
+          <span>Para ti, Mery</span>
+        </a>
+        <a class="gift-back" href="./index.html#inicio"><span aria-hidden="true">←</span> Volver</a>
+      </header>
+
+      <main>
+        <section class="gift-hero" aria-labelledby="gift-title">
+          <div class="gift-copy">
+            <p class="gift-kicker">Un regalo de Dani</p>
+            <h1 id="gift-title">Para ti,<br /><em>Mery.</em></h1>
+            <p class="gift-lead">Un recuerdo para guardar cerca y volver a él cuando quieras.</p>
+            <p class="gift-featured-quote">“Ella era como una puesta de sol.”</p>
+            <p class="gift-signature">Con cariño,<br /><span>Dani</span></p>
+          </div>
+
+          <figure class="gift-video-card" id="regalo-video">
+            <div class="gift-video-frame">
+              <video id="gift-video" controls playsinline preload="metadata" poster="./media/regalo/dani-regalo-poster.jpg" width="720" height="1280" aria-label="Vídeo de Dani para Mery">
+                <source src="./media/regalo/dani-regalo.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este vídeo.
+              </video>
+            </div>
+            <figcaption class="gift-video-meta">
+              <button class="gift-fullscreen" id="gift-fullscreen" type="button">Ver en grande <span aria-hidden="true">↗</span></button>
+              <span>72 segundos · Activa el sonido</span>
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="gift-words" aria-labelledby="gift-words-title">
+          <div class="gift-words-heading">
+            <p class="gift-kicker">Palabras que se quedan</p>
+            <h2 id="gift-words-title">Porque los recuerdos<br /><em>son las personas.</em></h2>
+          </div>
+          <div class="gift-quotes">
+            <blockquote>
+              <p>“Como ver el mar después de mucho tiempo.”</p>
+              <cite>— Dani</cite>
+            </blockquote>
+            <blockquote>
+              <p>“Y yo quiero seguir teniendo muchos más recuerdos contigo.”</p>
+              <cite>— Dani</cite>
+            </blockquote>
+            <blockquote>
+              <p>“Felicidades hoy y en todos tus días.”</p>
+              <cite>— Dani</cite>
+            </blockquote>
+          </div>
+        </section>
+
+        <section class="gift-close" aria-label="Cierre del regalo">
+          <p>“Te quiero mucho.”</p>
+          <a href="./index.html#inicio">Volver a la experiencia <span aria-hidden="true">↗</span></a>
+        </section>
+      </main>
+
+      <footer class="gift-footer">Un recuerdo para volver a mirar.</footer>
+    </div>
+
+    <nav class="bottom-nav" data-bottom-nav aria-label="Navegación principal">
+      <a href="./index.html#inicio" data-nav="home" aria-label="Inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z" /></svg><span>Inicio</span></a>
+      <a href="./index.html#archivo" data-nav="memories" aria-label="Recuerdos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="8" cy="9" r="1.5" /><path d="m4 17 5-5 3 3 2-2 6 5" /></svg><span>Recuerdos</span></a>
+      <a href="./dedicatorias.html" data-nav="dedications" aria-label="Dedicatorias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.6c0 5.2-8.8 10-8.8 10s-8.8-4.8-8.8-10A4.4 4.4 0 0 1 12 6.2a4.4 4.4 0 0 1 8.8 2.4Z" /></svg><span>Dedicatorias</span></a>
+      <a href="./cuadrilla.html" data-nav="quadrilla" aria-label="Cuadrilla"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3" /><circle cx="17" cy="10" r="2.5" /><path d="M3 20c0-3.5 2.4-6 6-6s6 2.5 6 6M15 15c3.4-.2 5.7 1.6 6 5" /></svg><span>Cuadrilla</span></a>
+      <a href="./regalo.html" data-nav="gift" aria-label="Regalo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v11H3zM2 7h20v3H2zM12 7v14M12 7H8.5a2.5 2.5 0 1 1 2.2-3.7L12 7Zm0 0h3.5a2.5 2.5 0 1 0-2.2-3.7L12 7Z" /></svg><span>Regalo</span></a>
+    </nav>
+  </body>
+</html>

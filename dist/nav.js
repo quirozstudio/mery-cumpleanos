@@ -9,6 +9,7 @@
     if (path === 'persona.html') return 'dedications';
       if (path === 'dedicatorias.html') return 'dedications';
     if (path === 'cuadrilla.html') return 'quadrilla';
+    if (path === 'regalo.html') return 'gift';
     const hash = window.location.hash.replace('#', '');
     if (hash === 'archivo') return 'memories';
     if (hash === 'dedicatorias') return 'dedications';

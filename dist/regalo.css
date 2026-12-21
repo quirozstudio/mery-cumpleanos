@@ -1,0 +1,76 @@
+.gift-page {
+  min-height: 100%;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, rgba(53, 28, 43, 0.26), rgba(255, 249, 245, 0.72) 40%, rgba(255, 249, 245, 0.92)),
+    url('./media/nature-sunset.webp') center / cover fixed no-repeat;
+}
+
+.gift-page::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(115deg, rgba(255, 221, 193, 0.3), transparent 44%, rgba(147, 84, 108, 0.2));
+  content: '';
+  pointer-events: none;
+}
+
+.gift-shell { width: min(calc(100% - 3rem), 76rem); margin: 0 auto; padding-bottom: 8rem; }
+.gift-header { display: flex; align-items: center; justify-content: space-between; min-height: 5.5rem; border-bottom: 1px solid rgba(147, 84, 108, 0.22); }
+.gift-brand, .gift-back { color: var(--burgundy); text-decoration: none; }
+.gift-brand { display: inline-flex; align-items: center; gap: 0.75rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+.gift-brand-mark { display: grid; width: 2rem; height: 2rem; place-items: center; color: var(--ivory); background: var(--burgundy); border-radius: 50%; font-family: var(--serif); font-size: 1.25rem; font-weight: 500; letter-spacing: 0; }
+.gift-back { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.gift-hero { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(20rem, 0.9fr); align-items: center; gap: clamp(2.5rem, 8vw, 8rem); min-height: calc(100svh - 5.5rem); padding: clamp(3rem, 8vw, 6rem) 0; }
+.gift-copy { max-width: 32rem; }
+.gift-kicker { margin: 0 0 1.2rem; color: var(--burgundy); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+.gift-copy h1, .gift-words h2 { margin: 0; color: var(--ink); font-family: var(--serif); font-weight: 500; letter-spacing: -0.055em; line-height: 0.88; }
+.gift-copy h1 { font-size: clamp(4.5rem, 10vw, 8.8rem); }
+.gift-copy h1 em, .gift-words h2 em { color: var(--burgundy); font-family: var(--hand); font-size: 1.08em; font-style: normal; font-weight: 500; letter-spacing: 0; }
+.gift-lead { max-width: 23rem; margin: 2rem 0 2.6rem; color: var(--ink-soft); font-size: clamp(1.05rem, 2vw, 1.25rem); }
+.gift-featured-quote { max-width: 22rem; margin: 0; color: var(--burgundy); font-family: var(--serif); font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-style: italic; line-height: 1.05; }
+.gift-signature { margin: 2.2rem 0 0; color: var(--ink-soft); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.gift-signature span { display: inline-block; margin-top: 0.3rem; color: var(--burgundy); font-family: var(--hand); font-size: 2rem; letter-spacing: 0; text-transform: none; transform: rotate(-5deg); }
+.gift-video-card { width: min(100%, 31rem); margin: 0 auto; padding: 0.75rem 0.75rem 0.95rem; background: rgba(255, 249, 245, 0.74); border: 1px solid rgba(255, 249, 245, 0.9); border-radius: 1.8rem; box-shadow: 0 2rem 5rem rgba(75, 35, 51, 0.24), 0 0.4rem 1rem rgba(75, 35, 51, 0.12); backdrop-filter: blur(16px); }
+.gift-video-frame { overflow: hidden; aspect-ratio: 9 / 16; background: #28151f; border-radius: 1.25rem; }
+.gift-video-frame video { display: block; width: 100%; height: 100%; object-fit: cover; background: #28151f; }
+.gift-video-meta { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.8rem 0.25rem 0.05rem; color: var(--ink-soft); font-size: 0.67rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.gift-fullscreen { padding: 0; color: var(--burgundy); background: none; border: 0; font: inherit; font-weight: 700; letter-spacing: inherit; text-transform: inherit; cursor: pointer; }
+.gift-fullscreen span { display: inline-block; margin-left: 0.15rem; transition: transform 180ms ease; }
+.gift-fullscreen:hover span, .gift-fullscreen:focus-visible span { transform: translate(0.15rem, -0.15rem); }
+.gift-words { display: grid; grid-template-columns: minmax(14rem, 0.65fr) minmax(0, 1fr); gap: clamp(2rem, 8vw, 8rem); padding: clamp(4rem, 10vw, 8rem) 0; border-top: 1px solid rgba(147, 84, 108, 0.22); }
+.gift-words h2 { font-size: clamp(3.2rem, 6vw, 6rem); }
+.gift-quotes { display: grid; gap: 1rem; }
+.gift-quotes blockquote { margin: 0; padding: clamp(1.35rem, 3vw, 2rem); background: rgba(255, 249, 245, 0.72); border: 1px solid rgba(147, 84, 108, 0.14); border-radius: 1.2rem; box-shadow: 0 0.8rem 2rem rgba(75, 35, 51, 0.08); }
+.gift-quotes p { margin: 0 0 0.8rem; color: var(--ink); font-family: var(--serif); font-size: clamp(1.35rem, 2.2vw, 1.85rem); line-height: 1.08; }
+.gift-quotes cite { color: var(--burgundy); font-size: 0.65rem; font-style: normal; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+.gift-close { display: grid; justify-items: center; gap: 1.5rem; padding: clamp(4rem, 10vw, 8rem) 1rem; text-align: center; border-top: 1px solid rgba(147, 84, 108, 0.22); }
+.gift-close p { margin: 0; color: var(--burgundy); font-family: var(--hand); font-size: clamp(3rem, 7vw, 6rem); line-height: 0.9; transform: rotate(-3deg); }
+.gift-close a { color: var(--burgundy); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-decoration: none; text-transform: uppercase; }
+.gift-close a span { display: inline-block; margin-left: 0.35rem; transition: transform 180ms ease; }
+.gift-close a:hover span, .gift-close a:focus-visible span { transform: translate(0.2rem, -0.2rem); }
+.gift-footer { padding: 1.5rem 0 2rem; color: var(--ink-soft); border-top: 1px solid rgba(147, 84, 108, 0.22); font-size: 0.68rem; letter-spacing: 0.12em; text-align: center; text-transform: uppercase; }
+
+@media (max-width: 800px) {
+  .gift-page { background-attachment: scroll; }
+  .gift-shell { width: min(calc(100% - 1.25rem), 40rem); }
+  .gift-header { min-height: 4.4rem; }
+  .gift-brand { font-size: 0.6rem; }
+  .gift-back { font-size: 0.62rem; }
+  .gift-hero { display: block; min-height: 0; padding: 3.5rem 0 4.5rem; }
+  .gift-copy { margin-bottom: 2.8rem; }
+  .gift-copy h1 { font-size: clamp(4.2rem, 20vw, 7rem); }
+  .gift-lead { margin: 1.5rem 0 2rem; }
+  .gift-featured-quote { font-size: clamp(1.65rem, 7vw, 2.2rem); }
+  .gift-video-card { width: min(100%, 27rem); }
+  .gift-video-meta { align-items: flex-start; flex-direction: column; gap: 0.4rem; font-size: 0.6rem; }
+  .gift-words { display: block; padding: 4.5rem 0; }
+  .gift-words-heading { margin-bottom: 2.5rem; }
+  .gift-words h2 { font-size: clamp(3rem, 14vw, 5rem); }
+  .gift-quotes { gap: 0.75rem; }
+  .gift-quotes p { font-size: 1.4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gift-fullscreen span, .gift-close a span { transition: none; }
+}
