@@ -405,6 +405,29 @@ window.MERY_CONTENT = {
       media: [
         { type: 'audio', src: './media/mikel/mikel-mensaje.opus', alt: 'Audio de Mikel para Mery', label: 'Escuchar el mensaje de Mikel' }
       ]
+    },
+    {
+      id: 'miri',
+      name: 'Miri',
+      sourceBasis: 'Identificación confirmada por el nombre, la dedicatoria y las fotografías recibidas',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: 'Mi marika,',
+        paragraphs: [
+          'Quién me iba a decir que de una compañera de trabajo iba a salir una amiga como tú, mi correcaminos preferido…. La persona que me da la vida y me la quita en 5 minutitos 😂😂 por seguir viendote cumplir años… luego te doy un abrazo enorme y acabamos en el bingo, que creo que nunca has estado.'
+        ],
+        closing: 'TE QUIEROOOOO',
+        signature: 'Miri'
+      },
+      media: [
+        { type: 'image', src: './media/miri/miri1.jpg', alt: 'Fotografía compartida por Miri', width: 720, height: 1280 },
+        { type: 'image', src: './media/miri/miri2.jpg', alt: 'Fotografía compartida por Miri', width: 960, height: 1280 },
+        { type: 'image', src: './media/miri/miri3.jpg', alt: 'Fotografía compartida por Miri', width: 1280, height: 720 },
+        { type: 'image', src: './media/miri/miri4.jpg', alt: 'Fotografía compartida por Miri', width: 960, height: 1280 },
+        { type: 'image', src: './media/miri/miri5.jpg', alt: 'Fotografía compartida por Miri', width: 720, height: 1280 }
+      ]
     }
   ],
   collectiveArchive: [
