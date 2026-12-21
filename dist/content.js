@@ -368,6 +368,26 @@ window.MERY_CONTENT = {
         signature: 'Nora Norita'
       },
       media: []
+    },
+    {
+      id: 'angie',
+      name: 'Angie',
+      sourceBasis: 'Identificación confirmada por el nombre proporcionado, la dedicatoria y las fotografías recibidas',
+      status: 'Una dedicatoria para ti',
+      variant: 'portrait',
+      dedication: {
+        type: 'personal',
+        greeting: '',
+        paragraphs: [
+          'No sé en qué momento te convertiste en alguien tan especial para mi pero bendito momento, te quiero y te quiero bien cerquita siempre 🤍✨ feliz cumple añosss cabra loca, gracias por estar en todas. Que los cumplas felizzzz'
+        ],
+        closing: 'Te quiero',
+        signature: 'Angie'
+      },
+      media: [
+        { type: 'image', src: './media/angie/angie1.jpg', alt: 'Angie junto a Mery', width: 961, height: 1280 },
+        { type: 'image', src: './media/angie/angie2.jpg', alt: 'Angie junto a Mery en un recuerdo compartido', width: 961, height: 1280 }
+      ]
     }
   ],
   collectiveArchive: [
