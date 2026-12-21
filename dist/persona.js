@@ -49,9 +49,9 @@
   const personName = person.name;
   const hasDedication = Boolean(person.dedication);
 
-  document.title = `${personName} — Para ti, Mery`;
-  title.innerHTML = `${escapeHtml(personName)}<br /><em>para Mery.</em>`;
-  eyebrow.textContent = hasDedication ? 'Una carta para Mery' : 'Un espacio guardado para ti';
+  document.title = `${personName} — El álbum de Mery`;
+  title.innerHTML = `${escapeHtml(personName)}<br /><em>una carta para ti.</em>`;
+  eyebrow.textContent = hasDedication ? 'Una carta para ti' : 'Un espacio guardado para ti';
   lead.textContent = hasDedication
     ? (person.note || 'Una voz, unas fotografías y todo lo que quiso dejarte por escrito.')
     : 'La fotografía ya está aquí. Este rincón queda listo para guardar sus palabras.';

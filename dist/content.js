@@ -1,6 +1,6 @@
 window.MERY_CONTENT = {
   site: {
-    title: 'Para ti, Mery',
+    title: 'El álbum de Mery',
     intro: 'Hoy celebramos tu cumpleaños, pero también la suerte de tenerte cerca.',
     love: 'Esto es para ti, de todos nosotros. Te queremos.',
     entry: {
@@ -35,7 +35,7 @@ window.MERY_CONTENT = {
     closingVideo: {
       src: './media/idoia/v1.mp4',
       alt: 'Vídeo de Mery dando vueltas bajo la lluvia',
-      title: 'Qué suerte tenerte, Mery.',
+      title: 'Qué suerte tenerte.',
       note: 'Este regalo nace de todas las personas que te quieren y de los recuerdos que todavía nos quedan por crear contigo.',
       caption: 'Con todo nuestro cariño',
       width: 1024,

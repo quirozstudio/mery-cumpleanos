@@ -75,3 +75,95 @@
 @media (prefers-reduced-motion: reduce) {
   .gift-fullscreen span, .gift-close a span { transition: none; }
 }
+
+/* Dani's page: a distinct sunset editorial composition. */
+.gift-page {
+  --gift-serif: 'Bodoni Moda', var(--serif);
+  background:
+    radial-gradient(circle at 50% 25%, rgba(255, 218, 164, 0.72) 0 6%, rgba(255, 218, 164, 0) 27%),
+    radial-gradient(ellipse at 73% 37%, rgba(247, 151, 145, 0.62), rgba(247, 151, 145, 0) 38%),
+    linear-gradient(158deg, #211827 0%, #3d2743 28%, #704357 49%, #bf6d79 67%, #eda77f 85%, #f9d1a2 100%);
+  background-attachment: fixed;
+}
+
+.gift-page::before {
+  background:
+    linear-gradient(180deg, rgba(20, 14, 31, 0.38), transparent 34%, rgba(255, 223, 180, 0.12) 72%, rgba(255, 249, 245, 0.28)),
+    radial-gradient(ellipse at 50% 74%, rgba(255, 190, 130, 0.22), transparent 34%);
+  opacity: 0.95;
+}
+
+.gift-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  min-height: calc(100svh - 5.5rem);
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+}
+
+.gift-video-card {
+  grid-area: 1 / 1;
+  z-index: 2;
+  width: min(100%, 27rem);
+  min-width: 0;
+}
+
+.gift-video-frame { height: min(70svh, 42rem); aspect-ratio: 9 / 16; }
+
+.gift-copy {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  max-width: none;
+  pointer-events: none;
+}
+
+.gift-copy .gift-kicker,
+.gift-copy h1,
+.gift-lead,
+.gift-featured-quote,
+.gift-signature { position: absolute; }
+
+.gift-kicker { top: 8%; left: 0; color: rgba(255, 249, 245, 0.78); }
+.gift-words .gift-kicker { position: static; color: var(--burgundy); }
+
+.gift-copy h1 {
+  top: 25%;
+  left: 0;
+  margin: 0;
+  color: var(--ivory);
+  font-family: var(--gift-serif);
+  font-size: clamp(5rem, 9vw, 8.2rem);
+  font-weight: 400;
+  letter-spacing: -0.07em;
+  line-height: 0.78;
+  text-shadow: 0 0.75rem 2rem rgba(33, 24, 39, 0.18);
+}
+
+.gift-copy h1 em { color: #ffd2ad; font-family: var(--gift-serif); font-size: 0.94em; font-style: italic; letter-spacing: -0.06em; }
+.gift-lead { right: 0; bottom: 13%; max-width: 13rem; margin: 0; color: rgba(255, 249, 245, 0.78); font-size: 0.85rem; line-height: 1.55; text-align: right; }
+.gift-featured-quote { top: 20%; right: 0; max-width: 15rem; margin: 0; color: #ffe1be; font-family: var(--gift-serif); font-size: clamp(1.35rem, 2.4vw, 2rem); line-height: 1.06; text-align: right; }
+.gift-signature { right: 0; bottom: 4%; margin: 0; color: rgba(255, 249, 245, 0.7); font-size: 0.68rem; letter-spacing: 0.12em; text-align: right; text-transform: uppercase; }
+.gift-signature span { color: #ffd2ad; font-size: 2rem; }
+.gift-words h2, .gift-quotes p { font-family: var(--gift-serif); }
+
+@media (max-width: 800px) {
+  .gift-page { background-attachment: scroll; }
+  .gift-hero { display: flex; min-height: 0; flex-direction: column; align-items: stretch; padding: 2.5rem 0 4.5rem; }
+  .gift-video-card { order: 1; width: 100%; min-width: 0; }
+  .gift-video-frame { width: 100%; min-width: 0; height: auto; aspect-ratio: 9 / 16; }
+  .gift-video-frame video { width: 100%; min-width: 0; height: auto; aspect-ratio: 9 / 16; }
+  .gift-copy { position: relative; order: 2; inset: auto; display: flex; width: 100%; max-width: 28rem; flex-direction: column; align-items: flex-start; gap: 1.4rem; margin: 2rem auto 0; pointer-events: auto; }
+  .gift-kicker, .gift-copy h1, .gift-lead, .gift-featured-quote, .gift-signature { position: static; max-width: none; margin: 0; text-align: left; }
+  .gift-words .gift-kicker { color: var(--burgundy); }
+  .gift-copy { padding: 1.4rem 1rem 1.8rem; background: rgba(255, 249, 245, 0.1); border: 1px solid rgba(255, 249, 245, 0.18); border-radius: 1.3rem; }
+  .gift-copy .gift-kicker { color: rgba(255, 249, 245, 0.8); }
+  .gift-copy h1 { color: var(--ivory); font-size: clamp(4.5rem, 20vw, 7rem); line-height: 0.8; text-shadow: none; }
+  .gift-copy h1 em { color: #ffd2ad; }
+  .gift-copy .gift-lead { color: rgba(255, 249, 245, 0.8); font-size: 1rem; }
+  .gift-copy .gift-featured-quote { color: #ffe1be; font-size: clamp(1.65rem, 7vw, 2.2rem); text-align: left; }
+  .gift-copy .gift-signature { color: rgba(255, 249, 245, 0.72); text-align: left; }
+  .gift-copy .gift-signature span { color: #ffd2ad; }
+}
