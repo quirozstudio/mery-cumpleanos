@@ -24,17 +24,18 @@
         ${dedication.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}
       </div>
       <p class="dedication-signoff">
-        ${dedication.closing ? `<span>${escapeHtml(dedication.closing)}</span>` : ''}
+        ${(Array.isArray(dedication.closing) ? dedication.closing : [dedication.closing]).filter(Boolean).map((line) => `<span>${escapeHtml(line)}</span>`).join('')}
         <strong>${escapeHtml(dedication.signature)}</strong>
       </p>
     </section>` : '';
 
-  const friendArchives = content.friendArchives.filter((archive) => ['maider', 'alba', 'idoia', 'aimar', 'ibon'].includes(archive.id));
+  const friendArchives = content.friendArchives.filter((archive) => ['maider', 'alba', 'idoia', 'aimar', 'andrea', 'ibon'].includes(archive.id));
   const entries = [
     friendArchives.find((archive) => archive.id === 'maider'),
     friendArchives.find((archive) => archive.id === 'alba'),
     friendArchives.find((archive) => archive.id === 'idoia'),
     friendArchives.find((archive) => archive.id === 'aimar'),
+    friendArchives.find((archive) => archive.id === 'andrea'),
     friendArchives.find((archive) => archive.id === 'ibon')
   ].filter(Boolean);
 

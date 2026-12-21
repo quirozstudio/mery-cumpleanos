@@ -510,6 +510,37 @@ window.MERY_CONTENT = {
       photos: [{ src: './media/aimar.jpeg', alt: 'Fotografía compartida por Aimar', width: 1200, height: 1600 }],
       videos: []
     },
+    {
+      id: 'andrea',
+      name: 'Andrea',
+      sourceBasis: 'Incorporación confirmada por el usuario',
+      note: 'Una amistad que sigue encontrando la manera de estar.',
+      dedication: {
+        type: 'personal',
+        greeting: 'Hola, Mery:',
+        paragraphs: [
+          'Hace ya más de quince años que nos conocemos. Todavía recuerdo aquellas conversaciones por Tuenti, antes incluso de conocernos en el instituto, cuando no teníamos ni idea de que íbamos a compartir tantos años de amistad ni de las mil y una cosas que la vida nos tenía preparadas.',
+          'Puede que nuestra amistad no sea perfecta, porque ninguna lo es, pero es real. Con sus cosas buenas y sus cosas malas, con nuestras diferencias y nuestros momentos difíciles, pero siempre con la amistad en el centro de todo.',
+          'Y eso es precisamente lo que más valoro de nosotras: que, pase lo que pase, siempre encontramos la manera de estar ahí la una para la otra. Que, por mucho tiempo que pase sin vernos, cuando volvemos a encontrarnos parece que el tiempo se hubiera detenido.',
+          'Nos vamos haciendo mayores. La vida nos llena de responsabilidades, tenemos menos tiempo libre y cada vez resulta más complicado encontrar momentos para vernos. Pero eso no cambia todo lo que somos ni todo lo que hemos construido juntas.',
+          'Gracias por cada uno de esos momentos que forman parte de nuestra historia. Por las risas, los enfados, los llantos, el cariño y por todas las versiones de nosotras mismas que hemos tenido la suerte de conocer a lo largo de estos años.',
+          'Deseo que esta nueva vuelta al sol te regale muchísima felicidad, momentos bonitos y todo el amor que mereces, rodeada de las personas que más quieres.',
+          'Ojalá sigamos sumando recuerdos, celebrando juntas, viéndonos crecer, cumplir nuestros sueños y prosperar.',
+          'No sé qué caminos nos tendrá preparados la vida, pero espero que, sean cuales sean, siempre encontremos la manera de seguir formando parte de la vida de la otra.',
+          'Porque hay amistades que no necesitan verse todos los días para saber que siguen estando ahí.'
+        ],
+        closing: ['Te quiero, amiga. ❤️', '¡Feliz cumpleaños!'],
+        signature: 'Andrea'
+      },
+      photos: [
+        { src: './media/andrea/andrea1.jpg', alt: 'Fotografía compartida por Andrea', width: 710, height: 1280 },
+        { src: './media/andrea/andrea2.jpg', alt: 'Fotografía compartida por Andrea', width: 960, height: 1280 },
+        { src: './media/andrea/andrea3.jpg', alt: 'Fotografía compartida por Andrea', width: 960, height: 1280 },
+        { src: './media/andrea/andrea4.jpg', alt: 'Fotografía compartida por Andrea', width: 1280, height: 1280 },
+        { src: './media/andrea/andrea5.jpg', alt: 'Fotografía compartida por Andrea', width: 857, height: 1280 }
+      ],
+      videos: []
+    },
   ],
   closing: {
     status: 'Con todo nuestro cariño',
