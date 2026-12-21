@@ -391,11 +391,14 @@ window.MERY_CONTENT = {
     }
   ],
   collectiveArchive: [
-    { src: './media/portada/5.jpeg', alt: 'Fotografía compartida para Mery', label: 'Recuerdo compartido', width: 1600, height: 1200 },
-    { src: './media/portada/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Todos juntos', width: 1600, height: 1200 },
-    { src: './media/portada/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'Un momento compartido', width: 2048, height: 1153 },
-    { src: './media/portada/merycalva.jpeg', alt: 'Mery en un recuerdo compartido', label: 'Siempre ella', width: 1086, height: 1448 },
-    { src: './media/portada/patri2.jpeg', alt: 'Fotografía compartida para Mery', label: 'Un recuerdo compartido', width: 1600, height: 1200 }
+    { src: './media/portada/5.jpeg', alt: 'Fotografía compartida de Mery con sus amigos', label: 'La risa siempre encuentra su lugar.', width: 1600, height: 1200 },
+    { src: './media/portada/grupo1.jpeg', alt: 'Mery junto a su grupo de amigos', label: 'Cuando estamos juntos, todo encaja.', width: 1600, height: 1200 },
+    { src: './media/portada/grupo2.jpeg', alt: 'Mery junto a sus compañeros', label: 'El día a día también guarda magia.', width: 2048, height: 1153 },
+    { src: './media/portada/irune10.jpeg', alt: 'Mery en un recuerdo compartido', label: 'La complicidad se reconoce al instante.', width: 1600, height: 1200 },
+    { src: './media/portada/irune9.jpeg', alt: 'Mery junto a sus amigos en una comida', label: 'Una mesa llena de historias.', width: 1600, height: 1200 },
+    { src: './media/portada/merycalva.jpeg', alt: 'Mery en su día a día', label: 'Tu forma de ser deja huella.', width: 1086, height: 1448 },
+    { src: './media/portada/patri2.jpeg', alt: 'Mery junto a sus amigas en un concierto', label: 'Las noches que se quedan dentro.', width: 1600, height: 1200 },
+    { src: './media/portada/grupo3.jpeg', alt: 'Mery junto a un grupo de amigos', label: 'Qué bonito coincidir en la vida.', width: 4032, height: 3024 }
   ],
   soloVideoArchive: [
     { type: 'video', src: './media/portada/meryfregando.mp4', poster: './media/portada/mery-fregando-poster.webp', alt: 'Vídeo de Mery fregando', label: 'Mery en acción', width: 474, height: 850 },

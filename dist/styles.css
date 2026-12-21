@@ -695,6 +695,30 @@ h2 em {
 
 .memory-card figcaption span:last-child { color: var(--champagne); }
 
+.memory-card--cover figcaption {
+  display: block;
+  padding: 0.8rem 0.15rem 0;
+  color: var(--burgundy);
+  font-family: var(--hand);
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 0.98;
+  text-transform: none;
+  transform: rotate(-1.5deg);
+}
+
+.memory-card--cover figcaption span:last-child { color: var(--burgundy); }
+
+.memory-card--cover figcaption::before {
+  display: block;
+  width: 2.6rem;
+  height: 1px;
+  margin-bottom: 0.55rem;
+  background: var(--champagne);
+  content: '';
+}
+
 .solo-videos {
   margin-top: clamp(4.5rem, 9vw, 8rem);
   padding: clamp(1.5rem, 4vw, 3rem);

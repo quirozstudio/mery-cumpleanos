@@ -110,9 +110,9 @@
   heroCaption.textContent = content.site.home.caption;
 
   collectiveGrid.innerHTML = content.collectiveArchive.map((media, index) => `
-    <figure class="memory-card reveal ${index === 0 ? 'is-visible' : ''}">
+    <figure class="memory-card memory-card--cover reveal ${index === 0 ? 'is-visible' : ''}">
       ${memoryMedia(media)}
-      <figcaption><span>${escapeHtml(media.label)}</span><span>${String(index + 1).padStart(2, '0')}</span></figcaption>
+      <figcaption><span>${escapeHtml(media.label)}</span></figcaption>
     </figure>`).join('');
 
   if (soloVideoGrid) {
