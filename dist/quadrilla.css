@@ -319,3 +319,29 @@ body {
 @media (min-width: 801px) {
   .bottom-nav { right: 2rem; left: auto; width: min(32rem, calc(100% - 4rem)); }
 }
+
+/* Keep the hero caption clear of the image and the fixed mobile navigation. */
+.quadrilla-hero-photo figcaption {
+  margin: 0.85rem 1rem 0;
+  color: var(--terracotta);
+  transform: none;
+}
+
+@media (max-width: 800px) {
+  .quadrilla-hero { gap: 2rem; padding-bottom: 4.5rem; }
+  .quadrilla-hero-photo { width: min(80vw, 24rem); }
+  .quadrilla-hero-photo figcaption {
+    margin: 0.65rem 1rem 0;
+    color: var(--terracotta);
+    font-size: 1.28rem;
+    line-height: 1.05;
+    text-align: center;
+    transform: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .quadrilla-hero { gap: 0.2rem; padding-top: 2rem; }
+  .quadrilla-hero-photo { width: 74vw; }
+  .quadrilla-hero-photo figcaption { margin-top: 0.35rem; font-size: 1rem; }
+}
